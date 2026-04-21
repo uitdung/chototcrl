@@ -12,7 +12,11 @@
     "flatten:so": "node flatten.js --type=2",
     "flatten:contay": "node flatten.js --type=3",
     "flatten": "node flatten.js",
-    "start": "npm run so"
+    "model:tayga": "node scrape_by_model.js --type=1",
+    "model:so": "node scrape_by_model.js --type=2",
+    "model:contay": "node scrape_by_model.js --type=3",
+    "model:all": "node scrape_by_model.js --type=all",
+    "start": "npm run model:all"
   },
   "dependencies": {
     "node-fetch": "^2.7.0"
