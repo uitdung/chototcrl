@@ -1,0 +1,22 @@
+fetch("https://gateway.chotot.com/v1/public/ad-listing?region_v2=13000&cg=2020&motorbiketype=1&st=s,k&limit=20&w=1&fingerprint=209d5743-bca4-45bd-92c4-4399654b1fb7&include_expired_ads=true&key_param_included=true&video_count_included=true", {
+  "headers": {
+    "accept": "application/json, text/plain, */*",
+    "accept-language": "en-GB,en-US;q=0.9,en;q=0.8,vi;q=0.7",
+    "cache-control": "no-cache",
+    "ct-fingerprint": "209d5743-bca4-45bd-92c4-4399654b1fb7",
+    "ct-platform": "web",
+    "pragma": "no-cache",
+    "priority": "u=1, i",
+    "sec-ch-ua": "\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"",
+    "sec-ch-ua-mobile": "?0",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "sec-fetch-dest": "empty",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-site": "same-site"
+  },
+  "referrer": "https://xe.chotot.com/",
+  "body": null,
+  "method": "GET",
+  "mode": "cors",
+  "credentials": "omit"
+});

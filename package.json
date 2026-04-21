@@ -1,0 +1,20 @@
+{
+  "name": "caoxe",
+  "version": "1.0.0",
+  "description": "Scraper để cào ảnh xe máy từ Chợ Tốt",
+  "main": "scrape.js",
+  "scripts": {
+    "tayga": "node scrape.js --type=1",
+    "so": "node scrape.js --type=2",
+    "contay": "node scrape.js --type=3",
+    "all": "npm run tayga && npm run so && npm run contay",
+    "flatten:tayga": "node flatten.js --type=1",
+    "flatten:so": "node flatten.js --type=2",
+    "flatten:contay": "node flatten.js --type=3",
+    "flatten": "node flatten.js",
+    "start": "npm run so"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}

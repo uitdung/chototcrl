@@ -1,0 +1,2652 @@
+{
+    "ads": [
+        {
+            "account_id": 12195466,
+            "account_name": "pham van vu",
+            "account_oid": "e0c512fe213d8b3159a0e97e65aaf262",
+            "ad_features": [],
+            "ad_id": 173954146,
+            "ad_labels": [],
+            "area": 111,
+            "area_name": "Quận Phú Nhuận",
+            "area_v2": 13111,
+            "avatar": "https://cdn.chotot.com/uac2/12195466",
+            "body": "Ab thái 2010 xe rin mới đúng chất Xe lướt cho cô chú anh chị siêu tầm..Xe lớn tuổi không sử dụng để lâu còn đúng chat .hàng hiếm có chất lượng thật sự kho kiếm",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 1,
+            "date": "1 phút trước",
+            "fee_type": [],
+            "full_name": "pham van vu",
+            "has_video": true,
+            "image": "https://cdn.chotot.com/oCzuZq0do-_iKQ1K49yY1kgd9ZmA9oNzV5aJAdtsy80/preset:listing/plain/549104b2f626964fdc0b1d5829b02451-2969138298882128583.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/4gGgyg_LoO9K4ORN4FcRXZwmBaruc53siBYL7ldBirI/preset:view/plain/549104b2f626964fdc0b1d5829b02451-2969138298882128583.jpg",
+                    "thumbnail": "https://cdn.chotot.com/oCzuZq0do-_iKQ1K49yY1kgd9ZmA9oNzV5aJAdtsy80/preset:listing/plain/549104b2f626964fdc0b1d5829b02451-2969138298882128583.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/fGDfrioXHeoV1l-BvG2PFrJj6JoaNM87BbfTiVSICd0/preset:view/plain/56afc7d0df4dea9f6c0984a21e97f65e-2969138298931249187.jpg",
+                    "thumbnail": "https://cdn.chotot.com/tl17Wpoh_wmpwAUIJBCSfrYhBvnl59YDZVvb-s1FktM/preset:listing/plain/56afc7d0df4dea9f6c0984a21e97f65e-2969138298931249187.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/_qLoaI4cO9fq5vkUXx6SVUv1tR-AYSHlHqY1ZKdEJ_c/preset:view/plain/7f447c5eacebd41a44e3f8e7748d63e2-2969138298477705761.jpg",
+                    "thumbnail": "https://cdn.chotot.com/GDi03DYMac-TeZCeYahGMDXvFDLKf87szteQaMsKtHU/preset:listing/plain/7f447c5eacebd41a44e3f8e7748d63e2-2969138298477705761.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/wSEmTe2EtK8XZp-FfMX-U9jK2_6craAuryJxLnfmrvU/preset:view/plain/f8a3c12d411a5b1e0f09e7c0f7ee70a6-2969138298559862416.jpg",
+                    "thumbnail": "https://cdn.chotot.com/rxPwSgcUzx7qO6_iRE05t2A-GEPxXyGvkGHtrdaUTAI/preset:listing/plain/f8a3c12d411a5b1e0f09e7c0f7ee70a6-2969138298559862416.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/4gGgyg_LoO9K4ORN4FcRXZwmBaruc53siBYL7ldBirI/preset:view/plain/549104b2f626964fdc0b1d5829b02451-2969138298882128583.jpg",
+                "https://cdn.chotot.com/fGDfrioXHeoV1l-BvG2PFrJj6JoaNM87BbfTiVSICd0/preset:view/plain/56afc7d0df4dea9f6c0984a21e97f65e-2969138298931249187.jpg",
+                "https://cdn.chotot.com/_qLoaI4cO9fq5vkUXx6SVUv1tR-AYSHlHqY1ZKdEJ_c/preset:view/plain/7f447c5eacebd41a44e3f8e7748d63e2-2969138298477705761.jpg",
+                "https://cdn.chotot.com/wSEmTe2EtK8XZp-FfMX-U9jK2_6craAuryJxLnfmrvU/preset:view/plain/f8a3c12d411a5b1e0f09e7c0f7ee70a6-2969138298559862416.jpg",
+                "https://cdn.chotot.com/16iEQXLwvV9khkesb42oZoATjPVNv4VLsZ8pwNJS8Qg/preset:view/plain/10d7f7d4f79f2f85e763208f968a4bc9-2969138298608998850.jpg",
+                "https://cdn.chotot.com/PhFkssGD46R1c_V7hQvQWdAiyqKMUV2Qv9vj_3-qR9Y/preset:view/plain/c3817319d904aea8407f89481256a30d-2969138300725049833.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.798076,
+            "list_id": 130566858,
+            "list_time": 1776746185000,
+            "location": "10.7980758,106.6740811",
+            "longitude": 106.67408,
+            "mileage_v2": 20000,
+            "motorbikebrand": 1,
+            "motorbikemodel": 333,
+            "motorbikeorigin": 4,
+            "motorbiketype": 1,
+            "number_of_images": 6,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2010"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 59000000,
+            "price_string": "59.000.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2010,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/12195466",
+                "full_name": "pham van vu",
+                "live_ads": 15,
+                "sold_ads": 51
+            },
+            "sold_ads": 51,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Honda Air Blade 2010 Đen cam",
+            "thumbnail_image": "https://cdn.chotot.com/oCzuZq0do-_iKQ1K49yY1kgd9ZmA9oNzV5aJAdtsy80/preset:listing/plain/549104b2f626964fdc0b1d5829b02451-2969138298882128583.jpg",
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [
+                {
+                    "gif_url": "https://videodelivery.net/05858d2fa015d4f82508f746fa0055d7/thumbnails/thumbnail.gif?width=144&height=216&duration=3s&fps=15&fit=crop",
+                    "id": "05858d2fa015d4f82508f746fa0055d7",
+                    "thumbnail": "https://videodelivery.net/05858d2fa015d4f82508f746fa0055d7/thumbnails/thumbnail.jpg",
+                    "url": "https://videodelivery.net/05858d2fa015d4f82508f746fa0055d7/manifest/video.m3u8",
+                    "view_count": 135
+                }
+            ],
+            "ward": 9332,
+            "ward_name": "Phường 8",
+            "ward_name_v3": "Phường Phú Nhuận",
+            "webp_image": "https://cdn.chotot.com/s8cOh-cbe-BJIXgWmS6Mj0caT0Qni-imVqM6Tu1gkdc/preset:listing/plain/549104b2f626964fdc0b1d5829b02451-2969138298882128583.webp"
+        },
+        {
+            "account_id": 235388,
+            "account_name": "Anh Thuận",
+            "account_oid": "e376786e953aec2f933d18db9c20703d",
+            "ad_features": [],
+            "ad_id": 175260912,
+            "ad_labels": [],
+            "area": 101,
+            "area_name": "Quận 6",
+            "area_v2": 13101,
+            "avatar": "https://cdn.chotot.com/uac2/235388",
+            "body": "Bán xe Vision 2024, màu xám xi măng, BSTP, đi được 6000km, khóa SMK\n\nĐịa chỉ 170A Bến Phú Lâm Phường Bình Tây",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "2 phút trước",
+            "fee_type": [],
+            "full_name": "Anh Thuận",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/c4W5aJEf-usTOWU5tIn_wjST4q5Wdgdw20ChthfLKqY/preset:listing/plain/ec81572fba1e48763bccfe9f0194326e-2978889527960379047.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/tUPqeVxEvQn5k--TLDZKe8I41QV9deXCnqye9C9H5UI/preset:view/plain/ec81572fba1e48763bccfe9f0194326e-2978889527960379047.jpg",
+                    "thumbnail": "https://cdn.chotot.com/c4W5aJEf-usTOWU5tIn_wjST4q5Wdgdw20ChthfLKqY/preset:listing/plain/ec81572fba1e48763bccfe9f0194326e-2978889527960379047.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/hxYR7rhYa3d_E64Vp2aSwD-qlKUb-GMJlhSn4BLg97U/preset:view/plain/57962a3b61f3e274d1566ec41641b06a-2978889528234327129.jpg",
+                    "thumbnail": "https://cdn.chotot.com/IBbU8QIjfiDi3lTApBVVIhMDzL1VNhDkkxXJNqaTGWE/preset:listing/plain/57962a3b61f3e274d1566ec41641b06a-2978889528234327129.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/8lQEPuq3gOkE6t5sSFFZ5HgYoDIUmQWnTNo-m2PfIo4/preset:view/plain/4869211b263913ad539810520f611a8c-2978889529375243353.jpg",
+                    "thumbnail": "https://cdn.chotot.com/ZbFNPQc7q8JxL46oSsmrE4gHMPMa9Htrx9RWkWy-yqs/preset:listing/plain/4869211b263913ad539810520f611a8c-2978889529375243353.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/_3InbnXTg9mxuVa9Ip8GruWNMV5HsBRzaSo9Q0Ax_Kw/preset:view/plain/5f074b6bece2919a20486b574c1e005c-2978889529656956631.jpg",
+                    "thumbnail": "https://cdn.chotot.com/QIaV_hLy9A6WyJ4lY_PIe6kQy9GfXWECUxTSRVX_lFQ/preset:listing/plain/5f074b6bece2919a20486b574c1e005c-2978889529656956631.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/tUPqeVxEvQn5k--TLDZKe8I41QV9deXCnqye9C9H5UI/preset:view/plain/ec81572fba1e48763bccfe9f0194326e-2978889527960379047.jpg",
+                "https://cdn.chotot.com/hxYR7rhYa3d_E64Vp2aSwD-qlKUb-GMJlhSn4BLg97U/preset:view/plain/57962a3b61f3e274d1566ec41641b06a-2978889528234327129.jpg",
+                "https://cdn.chotot.com/8lQEPuq3gOkE6t5sSFFZ5HgYoDIUmQWnTNo-m2PfIo4/preset:view/plain/4869211b263913ad539810520f611a8c-2978889529375243353.jpg",
+                "https://cdn.chotot.com/_3InbnXTg9mxuVa9Ip8GruWNMV5HsBRzaSo9Q0Ax_Kw/preset:view/plain/5f074b6bece2919a20486b574c1e005c-2978889529656956631.jpg",
+                "https://cdn.chotot.com/RtBFJ-4XmzLR2lGlRk28TiInmJ3dDPdvGEVlgaIo5oI/preset:view/plain/2631d8fb1fbb7cf179a38d2ae1390dac-2978889530871745141.jpg",
+                "https://cdn.chotot.com/wY_NN1eKMyLhOyIUBiWswvR4C__5PPtgC4c8YLoV1rM/preset:view/plain/c882e1fa95f61da4c5af3d6fd4f45513-2978889531148920845.jpg",
+                "https://cdn.chotot.com/4IZH-hX5mbwM_MJU5REi8XCHVHyARru2CbyVZW8l210/preset:view/plain/dc1f82356a4962310524a23eb5413943-2978889532439961255.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.752286,
+            "list_id": 131683113,
+            "list_time": 1776746129000,
+            "location": "10.7522857,106.640183",
+            "longitude": 106.64018,
+            "mileage": 2,
+            "mileage_v2": 6000,
+            "motorbikebrand": 1,
+            "motorbikemodel": 21,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 7,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2024"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 34500000,
+            "price_string": "34.500.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2024,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/235388",
+                "full_name": "Anh Thuận",
+                "live_ads": 2,
+                "sold_ads": 21
+            },
+            "sold_ads": 21,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Honda Vision 2024 Xám Xi Măng BSTP 6000km KHÓA SMK",
+            "thumbnail_image": "https://cdn.chotot.com/c4W5aJEf-usTOWU5tIn_wjST4q5Wdgdw20ChthfLKqY/preset:listing/plain/ec81572fba1e48763bccfe9f0194326e-2978889527960379047.jpg",
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9428,
+            "ward_name": "Phường 9",
+            "ward_name_v3": "Phường Bình Tây",
+            "webp_image": "https://cdn.chotot.com/d21k0-PqCVKjokYmOSt7AfchuZOLZuH1bSLqDRr32X0/preset:listing/plain/ec81572fba1e48763bccfe9f0194326e-2978889527960379047.webp"
+        },
+        {
+            "account_id": 129213,
+            "account_name": "Phạm thanh Trí ",
+            "account_oid": "72bddf195fe27c30ae8410e8ead4fb8a",
+            "ad_features": [],
+            "ad_id": 174453296,
+            "ad_labels": [],
+            "area": 98,
+            "area_name": "Quận 3",
+            "area_v2": 13098,
+            "avatar": "https://cdn.chotot.com/uac2/129213",
+            "average_rating": 4.3,
+            "average_rating_for_seller": 4.3,
+            "body": "Xe máy Honda Click màu trắng, thiết kế nhỏ gọn, phù hợp di chuyển trong thành phố. \n - Động cơ bền bỉ, tiết kiệm xăng. \n - Xe giữ gìn cẩn thận, vận hành êm ái.\nXe giấy tờ dầy đủ.mọi chức năng vẫn hoạt động tốt\n.bán tại nhà giá còn bớt.thanks",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 1,
+            "date": "2 phút trước",
+            "fee_type": [],
+            "full_name": "Phạm thanh Trí ",
+            "giveaway": false,
+            "has_video": true,
+            "image": "https://cdn.chotot.com/ELI6wo43Z77H1YUqDwzEVwcA3Kwo_LWgAMTlCQBdlQw/preset:listing/plain/c26a1776c8b4c2c3aac70e99637274db-2973963488690211366.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/7qEY65rITcpRu33Y7x3FnelSalfvqLz4PVEv4JU-cP0/preset:view/plain/c26a1776c8b4c2c3aac70e99637274db-2973963488690211366.jpg",
+                    "thumbnail": "https://cdn.chotot.com/ELI6wo43Z77H1YUqDwzEVwcA3Kwo_LWgAMTlCQBdlQw/preset:listing/plain/c26a1776c8b4c2c3aac70e99637274db-2973963488690211366.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/RM2hAQIpmyHeiHwtv0_LdF9MibeLuiO0Wv9461dKa4Y/preset:view/plain/7e1655000653435c5482166a2040bd0a-2973963488810673899.jpg",
+                    "thumbnail": "https://cdn.chotot.com/3NxzexsqR44eUEbvV0xxVy7y56nAcPWbkihasvB_mxk/preset:listing/plain/7e1655000653435c5482166a2040bd0a-2973963488810673899.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/PcFw8PO9hn6kP7BvlUdUX4R9eRyxU-Sx4LR0PtVGldo/preset:view/plain/1309c21dbba98b334415e13a668c0be3-2973963488918203569.jpg",
+                    "thumbnail": "https://cdn.chotot.com/iLD5UE79BRDokjxyttWOKPUXJTsYWBSXjpoavQCa86s/preset:listing/plain/1309c21dbba98b334415e13a668c0be3-2973963488918203569.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/e1iTOsCkZJSr1iSnfasHAbUHp4QU2fONtFopQEFivK4/preset:view/plain/b0b8d475df57253582ee563786021e44-2973963488688550103.jpg",
+                    "thumbnail": "https://cdn.chotot.com/lRtodx_frCFisC0AGj7NlpuqPxhPBElhdfFraCtfyoM/preset:listing/plain/b0b8d475df57253582ee563786021e44-2973963488688550103.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/7qEY65rITcpRu33Y7x3FnelSalfvqLz4PVEv4JU-cP0/preset:view/plain/c26a1776c8b4c2c3aac70e99637274db-2973963488690211366.jpg",
+                "https://cdn.chotot.com/RM2hAQIpmyHeiHwtv0_LdF9MibeLuiO0Wv9461dKa4Y/preset:view/plain/7e1655000653435c5482166a2040bd0a-2973963488810673899.jpg",
+                "https://cdn.chotot.com/PcFw8PO9hn6kP7BvlUdUX4R9eRyxU-Sx4LR0PtVGldo/preset:view/plain/1309c21dbba98b334415e13a668c0be3-2973963488918203569.jpg",
+                "https://cdn.chotot.com/e1iTOsCkZJSr1iSnfasHAbUHp4QU2fONtFopQEFivK4/preset:view/plain/b0b8d475df57253582ee563786021e44-2973963488688550103.jpg",
+                "https://cdn.chotot.com/m-gdelPQqnltmLPqqOZtckVwbCGYtRYSpjbVQqk01tQ/preset:view/plain/75a4d9e84e2be5a48ae730587ebc6f58-2973963488824724902.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.781254,
+            "list_id": 130997199,
+            "list_time": 1776746119000,
+            "location": "10.7812538,106.6766605",
+            "longitude": 106.67666,
+            "mileage": 10,
+            "mileage_v2": 45123,
+            "motorbikebrand": 1,
+            "motorbikemodel": 9,
+            "motorbiketype": 1,
+            "number_of_images": 5,
+            "orig_list_time": 1772620596000,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2010"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 5800000,
+            "price_string": "5.800.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2010,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/129213",
+                "full_name": "Phạm thanh Trí ",
+                "live_ads": 12,
+                "sold_ads": 999
+            },
+            "sold_ads": 999,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Honda Click màu Trắng",
+            "thumbnail_image": "https://cdn.chotot.com/ELI6wo43Z77H1YUqDwzEVwcA3Kwo_LWgAMTlCQBdlQw/preset:listing/plain/c26a1776c8b4c2c3aac70e99637274db-2973963488690211366.jpg",
+            "total_rating": 54,
+            "total_rating_for_seller": 54,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [
+                {
+                    "gif_url": "https://videodelivery.net/a048a8d54b7cd88c9c594053a1e12b37/thumbnails/thumbnail.gif?width=144&height=216&duration=3s&fps=15&fit=crop",
+                    "id": "a048a8d54b7cd88c9c594053a1e12b37",
+                    "thumbnail": "https://videodelivery.net/a048a8d54b7cd88c9c594053a1e12b37/thumbnails/thumbnail.jpg",
+                    "url": "https://videodelivery.net/a048a8d54b7cd88c9c594053a1e12b37/manifest/video.m3u8",
+                    "view_count": 206
+                }
+            ],
+            "ward": 9359,
+            "ward_name": "Phường 10",
+            "ward_name_v3": "Phường Nhiêu Lộc",
+            "webp_image": "https://cdn.chotot.com/rBb4G6qQOHF88zCCQBxX1Jvua4E83Qcm05MGzGlcJVo/preset:listing/plain/c26a1776c8b4c2c3aac70e99637274db-2973963488690211366.webp"
+        },
+        {
+            "account_id": 867073,
+            "account_name": "Phan Tấn",
+            "account_oid": "0d171e85497d1dc4f3d35c403aa8c80f",
+            "ad_features": [],
+            "ad_id": 175177803,
+            "ad_labels": [],
+            "area": 113,
+            "area_name": "Quận Tân Phú",
+            "area_v2": 13113,
+            "avatar": "https://cdn.chotot.com/uac2/867073",
+            "average_rating": 4.5,
+            "average_rating_for_seller": 4.5,
+            "body": "Air Blade 2012\ncòn đẹp.nguyên zin. máy êm \nsử dụng kỹ. bảo dưỡng định kỳ \nbảo hành cho khách khi sử dụng \nsố Sài Gòn. chính chủ \ncông chứng liền \ncó hỗ trợ trả góp ngân hàng \ncó thanh toán qua thẻ tín dụng \ncó hỗ trợ sang tên rút gốc \ncó trao đổi với các dòng xe khác",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "3 phút trước",
+            "fee_type": [],
+            "full_name": "Phan Tấn",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/GcSa94W6nz1hUFq66-ASsIoabFcvHASlrWnrJT4DE5A/preset:listing/plain/911f2e5dc5741f6f59ad209bca9e530f-2978403111522883287.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/oGNmII1aAe39jI2TypQpzpGqR8WUGokbqY9S7q-TEXM/preset:view/plain/911f2e5dc5741f6f59ad209bca9e530f-2978403111522883287.jpg",
+                    "thumbnail": "https://cdn.chotot.com/GcSa94W6nz1hUFq66-ASsIoabFcvHASlrWnrJT4DE5A/preset:listing/plain/911f2e5dc5741f6f59ad209bca9e530f-2978403111522883287.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/aonWjL-MigXFu6p0NpdOC_mlaLc9gkOoqPIgqIya6ms/preset:view/plain/49e17e0a33c17b9c64eb826e57fe353f-2978403111473220213.jpg",
+                    "thumbnail": "https://cdn.chotot.com/Jn63O5SGNvt5LHa3WBf6EgZcwdYKsndYOTStQ6z9bPk/preset:listing/plain/49e17e0a33c17b9c64eb826e57fe353f-2978403111473220213.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/yaeVqOX-0fJythLyWj_mXJfn_INJHBWu-b4swNUwMeg/preset:view/plain/3bfdde6364a10160d6b86bbd6e42414b-2978403112836906107.jpg",
+                    "thumbnail": "https://cdn.chotot.com/JpkbCopjmSTzJ2uLTyIpiveiePSaPwg2mzoqmQn1NBM/preset:listing/plain/3bfdde6364a10160d6b86bbd6e42414b-2978403112836906107.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/PLQm1yhigzj8btX6Ztr0vW2EywGCVLvlrvA940AtDbQ/preset:view/plain/efc41888c5894b2f4cdf6e2cd9d12cb4-2978403112865126103.jpg",
+                    "thumbnail": "https://cdn.chotot.com/rZcVCa9mqp3tVxZkqakFrz1it-LkPhJO3vPvxH6eBvw/preset:listing/plain/efc41888c5894b2f4cdf6e2cd9d12cb4-2978403112865126103.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/oGNmII1aAe39jI2TypQpzpGqR8WUGokbqY9S7q-TEXM/preset:view/plain/911f2e5dc5741f6f59ad209bca9e530f-2978403111522883287.jpg",
+                "https://cdn.chotot.com/aonWjL-MigXFu6p0NpdOC_mlaLc9gkOoqPIgqIya6ms/preset:view/plain/49e17e0a33c17b9c64eb826e57fe353f-2978403111473220213.jpg",
+                "https://cdn.chotot.com/yaeVqOX-0fJythLyWj_mXJfn_INJHBWu-b4swNUwMeg/preset:view/plain/3bfdde6364a10160d6b86bbd6e42414b-2978403112836906107.jpg",
+                "https://cdn.chotot.com/PLQm1yhigzj8btX6Ztr0vW2EywGCVLvlrvA940AtDbQ/preset:view/plain/efc41888c5894b2f4cdf6e2cd9d12cb4-2978403112865126103.jpg",
+                "https://cdn.chotot.com/RCCliHy1z9tFPLzSoe0o3qGtnps2aI6FYd5ooRJejeQ/preset:view/plain/aa4c66942a9755dd250daf714d64ea09-2978403114224749173.jpg",
+                "https://cdn.chotot.com/1m0ahpDORQh8p1bH8IgTSmSx7fO7zNVOGvbErJL4x-M/preset:view/plain/37e41db0c5f973782269cad7479badf0-2978403114308032215.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": true,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.791454,
+            "list_id": 131611750,
+            "list_time": 1776746043000,
+            "location": "10.7914545,106.6335513",
+            "longitude": 106.63355,
+            "mileage": 8,
+            "mileage_v2": 35000,
+            "motorbikebrand": 1,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 3,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 6,
+            "orig_list_time": 1775266939000,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2012"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 12200000,
+            "price_string": "12.200.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2012,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/867073",
+                "full_name": "Phan Tấn",
+                "live_ads": 31,
+                "sold_ads": 33
+            },
+            "shop": {
+                "address": "1069 Đường Lũy Bán Bích, Phường Tân Thành, Quận Tân Phú, Hồ Chí Minh, Việt Nam",
+                "alias": "VddrYxYQAvxY2V5",
+                "createdDate": "1562317716",
+                "modifiedDate": 1774946407,
+                "name": "Cửa hàng xe máy Phan Tấn",
+                "profileImageUrl": "https://cdn.chotot.com/c7syNg4sx9icPkKjcyP2U0l2r3Cm2BnQXhib2LraiOE/preset:shopava/plain/005f9f299c53a11086f34ce3214cbe11-03d3c8009f0311e9a5f257f3c6e5f4f4.jpg",
+                "service_type": "membership",
+                "shopsCategoriesRelationships": [
+                    {
+                        "categoryId": 2000
+                    }
+                ],
+                "status": "accepted",
+                "urls": [
+                    {
+                        "url": "cuahangxemayphantan"
+                    }
+                ]
+            },
+            "shop_alias": "VddrYxYQAvxY2V5",
+            "sold_ads": 33,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "🔰AB 2011 - BSTP - 9C - Máy zin",
+            "thumbnail_image": "https://cdn.chotot.com/GcSa94W6nz1hUFq66-ASsIoabFcvHASlrWnrJT4DE5A/preset:listing/plain/911f2e5dc5741f6f59ad209bca9e530f-2978403111522883287.jpg",
+            "total_rating": 2,
+            "total_rating_for_seller": 2,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9318,
+            "ward_name": "Phường Tân Thành",
+            "ward_name_v3": "Phường Phú Thọ Hòa",
+            "webp_image": "https://cdn.chotot.com/O4b_yggOKTJQS-r4Yq1BCuUSzo52LMIhUAjMtWZUI70/preset:listing/plain/911f2e5dc5741f6f59ad209bca9e530f-2978403111522883287.webp"
+        },
+        {
+            "account_id": 3899865,
+            "account_name": "cháo trắng",
+            "account_oid": "570830799922d54666f0558d792c1700",
+            "ad_features": [],
+            "ad_id": 175454644,
+            "ad_labels": [],
+            "area": 107,
+            "area_name": "Quận 12",
+            "area_v2": 13107,
+            "avatar": "https://cdn.chotot.com/uac2/3899865",
+            "average_rating": 4.9,
+            "average_rating_for_seller": 4.9,
+            "body": "Xe máy Honda Vision đời 2015 màu vàng đồng, xe zin máy êm , áo có trầy\n - Xe vận hành êm ái, tiết kiệm xăng. \n - Phù hợp đi lại hàng ngày.\n Xe giấy tờ đầy đủ , sang tên nhờ dịch vụ \nGiá 15t \nXem xe quận 12",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "4 phút trước",
+            "fee_type": [],
+            "full_name": "cháo trắng",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/wBtOk8uS_kNh0dNC55KWxqJowxTQTnSU7rwBXtjjihw/preset:listing/plain/16b312ab597752da41f2013a1d43b330-2980076825237920186.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/O92bATJIOdxHHkI7Z_UAfh6veQTYvHtjszLIFdAnIDU/preset:view/plain/16b312ab597752da41f2013a1d43b330-2980076825237920186.jpg",
+                    "thumbnail": "https://cdn.chotot.com/wBtOk8uS_kNh0dNC55KWxqJowxTQTnSU7rwBXtjjihw/preset:listing/plain/16b312ab597752da41f2013a1d43b330-2980076825237920186.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/--8aDmr71vJ-X94aQZEg0BCK77YxDO4h6TnTwYErJnw/preset:view/plain/cc80ffee73c3ee29f7e12015a9e2fb8c-2980076825031574293.jpg",
+                    "thumbnail": "https://cdn.chotot.com/FRu2wz9St9NUGS_ErN-1Dpb_PR11XpkDjld_GpXEwjU/preset:listing/plain/cc80ffee73c3ee29f7e12015a9e2fb8c-2980076825031574293.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/F3XpGcoQJx2cRIpi573DVhbP7A6EvTclOMt43BKqM2g/preset:view/plain/9495a6832692e1516c7ed35a6d553790-2980076821642511125.jpg",
+                    "thumbnail": "https://cdn.chotot.com/zDWh2KPcsRAZsk2l_WwqjTja8spP2Fo9k1ZWpJrvpVc/preset:listing/plain/9495a6832692e1516c7ed35a6d553790-2980076821642511125.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/q5NJH50c2dWgZS7DBn4zllITGyGx2dqMXJvQuGM4QPk/preset:view/plain/63620a0bd5aab200879d43824a4b4975-2980076824859849087.jpg",
+                    "thumbnail": "https://cdn.chotot.com/f33LhN-1kwfZLl8rRn1muoDgBeachmnFZUGRzXsjfWw/preset:listing/plain/63620a0bd5aab200879d43824a4b4975-2980076824859849087.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/O92bATJIOdxHHkI7Z_UAfh6veQTYvHtjszLIFdAnIDU/preset:view/plain/16b312ab597752da41f2013a1d43b330-2980076825237920186.jpg",
+                "https://cdn.chotot.com/--8aDmr71vJ-X94aQZEg0BCK77YxDO4h6TnTwYErJnw/preset:view/plain/cc80ffee73c3ee29f7e12015a9e2fb8c-2980076825031574293.jpg",
+                "https://cdn.chotot.com/F3XpGcoQJx2cRIpi573DVhbP7A6EvTclOMt43BKqM2g/preset:view/plain/9495a6832692e1516c7ed35a6d553790-2980076821642511125.jpg",
+                "https://cdn.chotot.com/q5NJH50c2dWgZS7DBn4zllITGyGx2dqMXJvQuGM4QPk/preset:view/plain/63620a0bd5aab200879d43824a4b4975-2980076824859849087.jpg",
+                "https://cdn.chotot.com/JSAlhYsUMyVc0C0Qx5y9Wy1xXYO6ttKgxKRCscViBZk/preset:view/plain/ef83114da9ef81a9ace87fd477e10a65-2980076825185390016.jpg",
+                "https://cdn.chotot.com/kPVM65NgftgMqnrtUs1NiZ0WKm8t8IuVcs2DhYw2FmQ/preset:view/plain/9871947d1a669c5d3726ad52ab35a415-2980076824333064498.jpg",
+                "https://cdn.chotot.com/fPa-n5-lzgf6ESurpX3CFDNrv0V_RxDLfHGzOV7fuow/preset:view/plain/7538d549c9aff4235c526759517c858c-2980076824653688580.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.859661,
+            "list_id": 131849814,
+            "list_time": 1776746028000,
+            "location": "10.8596614,106.7057733",
+            "longitude": 106.70577,
+            "mileage": 3,
+            "mileage_v2": 12345,
+            "motorbikebrand": 1,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 21,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 7,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2015"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 15000000,
+            "price_string": "15.000.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2015,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/3899865",
+                "full_name": "cháo trắng",
+                "live_ads": 7,
+                "sold_ads": 19
+            },
+            "sold_ads": 19,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Honda Vision 2015 Vàng đồng",
+            "thumbnail_image": "https://cdn.chotot.com/wBtOk8uS_kNh0dNC55KWxqJowxTQTnSU7rwBXtjjihw/preset:listing/plain/16b312ab597752da41f2013a1d43b330-2980076825237920186.jpg",
+            "total_rating": 17,
+            "total_rating_for_seller": 10,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "vehicleguarantee": 3,
+            "videos": [],
+            "ward": 9232,
+            "ward_name": "Phường An Phú Đông",
+            "ward_name_v3": "Phường An Phú Đông",
+            "webp_image": "https://cdn.chotot.com/cNMLAMcskEOok6ccSdRJdV98asG4HCtlSX0ks8uUeS4/preset:listing/plain/16b312ab597752da41f2013a1d43b330-2980076825237920186.webp"
+        },
+        {
+            "account_id": 4619917,
+            "account_name": "Tuanduy",
+            "account_oid": "5230efd31cb10be7fc8ea8b3819a060f",
+            "ad_features": [],
+            "ad_id": 175476058,
+            "ad_labels": [],
+            "area": 113,
+            "area_name": "Quận Tân Phú",
+            "area_v2": 13113,
+            "avatar": "https://cdn.chotot.com/uac2/4619917",
+            "average_rating": 4.6,
+            "average_rating_for_seller": 4.6,
+            "body": "Xe máy Tuấn Duy cần bán Honda vision 2018 mới 90% biển số thành phố chính chủ bao công chứng. bảo hành 6 tháng bao trả đổi có hỗ trợ trả góp. chỉ cần căn cước công dân xe dưới 20 triệu không cần trả trước. xe trên 20 triệu trả trước 20%. góp qua thẻ tín dụng trả trước 0 đồng.  nợ xấu có căn cước công dân trả trước 50% bao đậu. cửa hàng có thu mua trao đổi tất cả các dòng xe Thank you.bao quay đầu tất cả các dòng xe cho anh em.                                                                        Địa chỉ cửa hàng 523 lũy bán Bích.                  Chi nhánh 455 lũy bán Bích.                              Chi nhánh 531 lũy bán Bích.                                      Chi nhánh 625 lũy bán Bích.                                 Chi nhánh 554 lũy bán",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "4 phút trước",
+            "fee_type": [],
+            "full_name": "Tuanduy",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/2hKiRc-87QpD-KdhtBMylLJRpBmM38kkHoyG89G-mbc/preset:listing/plain/c126e11c6689779b3d9d4ea6cf501868-2980207506222973717.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/jXVyaCoAIlhhl7nefIp95CUl45res25RQHx43_ZlbaA/preset:view/plain/c126e11c6689779b3d9d4ea6cf501868-2980207506222973717.jpg",
+                    "thumbnail": "https://cdn.chotot.com/2hKiRc-87QpD-KdhtBMylLJRpBmM38kkHoyG89G-mbc/preset:listing/plain/c126e11c6689779b3d9d4ea6cf501868-2980207506222973717.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/URoEhtiBWiJazcXrHCLP22W7ctmSP4oG58PMSL90hOA/preset:view/plain/93354f28ae032623384519e53d991034-2980207506242912900.jpg",
+                    "thumbnail": "https://cdn.chotot.com/p4mTvB83DffMeCM7P9LrhEdTdAjhS_bTqnIY3rUHe30/preset:listing/plain/93354f28ae032623384519e53d991034-2980207506242912900.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/Q97C4QDRP8jWsZ_sRUTptLMnyr77hwDYmWlL9tfMpsE/preset:view/plain/b41c4a49085df7c46aae1930baac163a-2980207507475293011.jpg",
+                    "thumbnail": "https://cdn.chotot.com/mkbqcBc4gT2v5nuAWOovAxBaPlP-yfqhsnDApiJUfvI/preset:listing/plain/b41c4a49085df7c46aae1930baac163a-2980207507475293011.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/K_oe5Fm3IRo00mdVQKnt3z3T-XQf8cVlyefP1aoeeGE/preset:view/plain/82ddcddde3b85e4ae8cf8434c159f8db-2980207507482441673.jpg",
+                    "thumbnail": "https://cdn.chotot.com/VUyy_-CR28IFNYUxm1eu9JTZS2pinx9jTEHIuUMZ8jk/preset:listing/plain/82ddcddde3b85e4ae8cf8434c159f8db-2980207507482441673.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/jXVyaCoAIlhhl7nefIp95CUl45res25RQHx43_ZlbaA/preset:view/plain/c126e11c6689779b3d9d4ea6cf501868-2980207506222973717.jpg",
+                "https://cdn.chotot.com/URoEhtiBWiJazcXrHCLP22W7ctmSP4oG58PMSL90hOA/preset:view/plain/93354f28ae032623384519e53d991034-2980207506242912900.jpg",
+                "https://cdn.chotot.com/Q97C4QDRP8jWsZ_sRUTptLMnyr77hwDYmWlL9tfMpsE/preset:view/plain/b41c4a49085df7c46aae1930baac163a-2980207507475293011.jpg",
+                "https://cdn.chotot.com/K_oe5Fm3IRo00mdVQKnt3z3T-XQf8cVlyefP1aoeeGE/preset:view/plain/82ddcddde3b85e4ae8cf8434c159f8db-2980207507482441673.jpg",
+                "https://cdn.chotot.com/2E51xBKezL4i87ipn4ZtZ4rriotP_DH0_0uy85MlEKA/preset:view/plain/81c5918fe1a20c5d3e8e5073510a3b8d-2980207508862441949.jpg",
+                "https://cdn.chotot.com/RR12uHpWGoFl5xt9XQbL8kC6wPei_TaiF1998URrX5M/preset:view/plain/17ab125123f3352b6a3151dafd74c1fa-2980207508911058608.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.778565,
+            "list_id": 131868346,
+            "list_time": 1776746003000,
+            "location": "10.7785654,106.6317792",
+            "longitude": 106.63178,
+            "mileage_v2": 10,
+            "motorbikebrand": 1,
+            "motorbikemodel": 21,
+            "motorbiketype": 1,
+            "number_of_images": 6,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2018"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 20500000,
+            "price_string": "20.500.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2018,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/4619917",
+                "full_name": "Tuanduy",
+                "live_ads": 369,
+                "sold_ads": 11233
+            },
+            "sold_ads": 11233,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Honda Vision 2018 Trắng Đã sử dụng",
+            "thumbnail_image": "https://cdn.chotot.com/2hKiRc-87QpD-KdhtBMylLJRpBmM38kkHoyG89G-mbc/preset:listing/plain/c126e11c6689779b3d9d4ea6cf501868-2980207506222973717.jpg",
+            "total_rating": 284,
+            "total_rating_for_seller": 284,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9320,
+            "ward_name": "Phường Phú Thạnh",
+            "ward_name_v3": "Phường Phú Thạnh",
+            "webp_image": "https://cdn.chotot.com/tI9gMLby0F2RvoYssS1NiWDCYegs60Mj6H8A3sT1vwg/preset:listing/plain/c126e11c6689779b3d9d4ea6cf501868-2980207506222973717.webp"
+        },
+        {
+            "account_id": 4229532,
+            "account_name": "Vũ Vũ",
+            "account_oid": "26196e271a74a1909145b53b914ac563",
+            "ad_features": [],
+            "ad_id": 173525549,
+            "ad_labels": [],
+            "area": 119,
+            "area_name": "Thành phố Thủ Đức",
+            "area_v2": 13119,
+            "avatar": "https://cdn.chotot.com/uac2/4229532",
+            "average_rating": 4.3,
+            "average_rating_for_seller": 4.6,
+            "body": "🌈Piaggio Sprint 125 2024 Lướt \n\n➖#BS_08231 \n➖Đk 2024 \n➖Odo 5k \n➖Full Đồ Theo Xe\n➖BSTP 9 Chủ Công Chứng \n\n💸 : 6x\n\n📲***",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "4 phút trước",
+            "fee_type": [],
+            "full_name": "Vũ Vũ",
+            "image": "https://cdn.chotot.com/tY3Ms29RuNDQQsi9Fwy40NRC_axfN021O5A2DbyqdsA/preset:listing/plain/139c3331401d04ab8d94ce4a7fb87ea3-2966239067299300016.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/Ot5dt1EEwjZPJIxIlI8CmTmYWREnKJk5MV29KejIAVs/preset:view/plain/139c3331401d04ab8d94ce4a7fb87ea3-2966239067299300016.jpg",
+                    "thumbnail": "https://cdn.chotot.com/tY3Ms29RuNDQQsi9Fwy40NRC_axfN021O5A2DbyqdsA/preset:listing/plain/139c3331401d04ab8d94ce4a7fb87ea3-2966239067299300016.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/UWEU6Mm7o3AhfgThF28jkHD8EbOE6kuDgyGZgZCHSo4/preset:view/plain/0fefc3588e96683de7b80fc8bf944f1d-2966239067622808566.jpg",
+                    "thumbnail": "https://cdn.chotot.com/rJ7MCEsmpti-mo3hzd02CmIiFgPA1QoF0Tv8rI9Rt2s/preset:listing/plain/0fefc3588e96683de7b80fc8bf944f1d-2966239067622808566.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/N9SAcfaQlkKJzzH6VcDTK4FPJqJXapO5i5VRyzDW-5Y/preset:view/plain/d032944821e5f948700585ed997708ef-2966239067674964886.jpg",
+                    "thumbnail": "https://cdn.chotot.com/vjjN2h09su48kkrzGmm8MLVXz_rJbO5q3gYD_YIxB2k/preset:listing/plain/d032944821e5f948700585ed997708ef-2966239067674964886.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/EDUuFtKRJCCWiQcNpJy2A-KVoNjEV6r9D0RRkTLGwPE/preset:view/plain/c486f5e72bc6fe51fed8fec0eb96e004-2966239067494892459.jpg",
+                    "thumbnail": "https://cdn.chotot.com/C70aVAQHbwUIJJmKy0rjwsyXDd00WaNbnlFPkL0JPRg/preset:listing/plain/c486f5e72bc6fe51fed8fec0eb96e004-2966239067494892459.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/Ot5dt1EEwjZPJIxIlI8CmTmYWREnKJk5MV29KejIAVs/preset:view/plain/139c3331401d04ab8d94ce4a7fb87ea3-2966239067299300016.jpg",
+                "https://cdn.chotot.com/UWEU6Mm7o3AhfgThF28jkHD8EbOE6kuDgyGZgZCHSo4/preset:view/plain/0fefc3588e96683de7b80fc8bf944f1d-2966239067622808566.jpg",
+                "https://cdn.chotot.com/N9SAcfaQlkKJzzH6VcDTK4FPJqJXapO5i5VRyzDW-5Y/preset:view/plain/d032944821e5f948700585ed997708ef-2966239067674964886.jpg",
+                "https://cdn.chotot.com/EDUuFtKRJCCWiQcNpJy2A-KVoNjEV6r9D0RRkTLGwPE/preset:view/plain/c486f5e72bc6fe51fed8fec0eb96e004-2966239067494892459.jpg",
+                "https://cdn.chotot.com/XM3LKQS-DjmIcD0jgG0ja3qmo6i_Mj_l1Q6uekZxUwc/preset:view/plain/3cdfc89afd58ac08752f448acf9e5c4f-2966239067630799493.jpg",
+                "https://cdn.chotot.com/FFeyJom7GT2VWjNM-DuURfuOXOqA1_LtiOl4j7feEYc/preset:view/plain/d087b318277ba9b2e89470033968d765-2966239067703638716.jpg",
+                "https://cdn.chotot.com/fjYhXx91WCMj3Mdq9bNIdSjnVdtEyL_3SuRr8Vm-JGo/preset:view/plain/2528bd06c971090803efbc7cbb52c261-2966239067412611288.jpg",
+                "https://cdn.chotot.com/pATT_G_QLyreNX5qf7NUjqdiBFZbsIgeyHK6D25hEek/preset:view/plain/44fd92376767abf47a9f5c8dbd1d4e15-2966239068813478877.jpg",
+                "https://cdn.chotot.com/y_nF10mAGfiakDasBcVflc-crCxvDwNoe9OwmCYUqeU/preset:view/plain/ba765915ebae0177290b92ae40d00ffd-2966239067529902215.jpg",
+                "https://cdn.chotot.com/W23dXH21GCBCqOytI7lTrrfu2ZGIY6Bkhn4BTB1MCPc/preset:view/plain/8f230e8ac1a6d01cdd36deda08715b72-2966239068083579905.jpg",
+                "https://cdn.chotot.com/QpRrmQh6vWimyHe6yTd6QK7sn9cik5wShBmj6m2WRoQ/preset:view/plain/2cffb5ccbc2ed903aba88acfb7d11f13-2966239067591180118.jpg",
+                "https://cdn.chotot.com/vscHsoGDM_F5PUKT88fwFTAy8KP0Uw8E0hjQ1N5f5nU/preset:view/plain/d613b13914b9119609f9267114dfa31e-2966239067488013277.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": true,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.852377,
+            "list_id": 130192366,
+            "list_time": 1776746003000,
+            "location": "10.8523767,106.763273",
+            "longitude": 106.763275,
+            "mileage": 1,
+            "mileage_v2": 5,
+            "motorbikebrand": 3,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 83,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 12,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2024"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "plate": "59",
+            "plate_filter": "59",
+            "price": 66000000,
+            "price_string": "66.000.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2024,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/4229532",
+                "full_name": "Vũ Vũ",
+                "live_ads": 31,
+                "sold_ads": 18
+            },
+            "shop": {
+                "address": "994 Đường Kha Vạn Cân Quận Thủ Đức, Hồ Chí Minh Việt Nam",
+                "alias": "q4lXNLYL812niaY",
+                "createdDate": "1538702567",
+                "isVerified": true,
+                "modifiedDate": 1768794076,
+                "name": "Xe máy 96 Bán xe cũ trả góp",
+                "profileImageUrl": "https://cdn.chotot.com/x_sUuA2-nOviukDfP1zc3DGuGqLRq1fDaJoCqgu-gXk/preset:shopava/plain/10628a8b7e096389e022ec1296dfa34e-2948551077223588867.jpg",
+                "service_type": "standalone",
+                "shopsCategoriesRelationships": [
+                    {
+                        "categoryId": 2000
+                    }
+                ],
+                "status": "accepted",
+                "urls": [
+                    {
+                        "url": "xemay96banxecutragop"
+                    }
+                ]
+            },
+            "shop_alias": "q4lXNLYL812niaY",
+            "sold_ads": 18,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "SPRINT 125 2024 LƯỚT 9 CHỦ",
+            "thumbnail_image": "https://cdn.chotot.com/tY3Ms29RuNDQQsi9Fwy40NRC_axfN021O5A2DbyqdsA/preset:listing/plain/139c3331401d04ab8d94ce4a7fb87ea3-2966239067299300016.jpg",
+            "total_rating": 32,
+            "total_rating_for_seller": 31,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9245,
+            "ward_name": "Phường Linh Chiểu (Quận Thủ Đức cũ)",
+            "ward_name_v3": "Phường Thủ Đức",
+            "webp_image": "https://cdn.chotot.com/6cQynRLz8U61Y2phQFcNb_vbh5yERPIYF5MvKydNipc/preset:listing/plain/139c3331401d04ab8d94ce4a7fb87ea3-2966239067299300016.webp"
+        },
+        {
+            "account_id": 324201,
+            "account_name": "Duy Khương",
+            "account_oid": "4df90f4570fe0164f3fb2876949dad7d",
+            "ad_features": [],
+            "ad_id": 174697924,
+            "ad_labels": [],
+            "area": 107,
+            "area_name": "Quận 12",
+            "area_v2": 13107,
+            "avatar": "https://cdn.chotot.com/uac2/324201",
+            "average_rating": 4.8,
+            "average_rating_for_seller": 4.5,
+            "body": "Cửa hàng cần thanh lý Ab nhập thái Fi bstp như hình.\nXe đẹp leng keng máy móc zin êm.\nMua về sử dụng liền ko tốn tiền sử chữa gì.\nPhiên bản Fi phun xăng điện tử rất tiết kiệm xăng.\nGiấy tờ đầy đủ mua bán cửa hàng viết giấy bao ko ai chanh chấp.\nBao quoay đầu cho ae nào muốn trải nghiệm.\nNhận Cầm Cố Giao Lưu xe khác bù trừ hợp lý.\nXem xe tại Cầm Đồ Duy Khương.\nĐ/c: 19M Tô Ký p.Trung Mỹ Tây Quận 12.",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "5 phút trước",
+            "fee_type": [],
+            "full_name": "Duy Khương",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/rWhF2UKuoBnCEntidN0Ujihkn443HHyn4I12QtK3wdw/preset:listing/plain/928350d3fcd92d26c3e104f5db6a4823-2978603823487879797.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/RQ4sZbmr6m9LPqdhIF1951ndN13orzBBz1GO8DMgvJ0/preset:view/plain/928350d3fcd92d26c3e104f5db6a4823-2978603823487879797.jpg",
+                    "thumbnail": "https://cdn.chotot.com/rWhF2UKuoBnCEntidN0Ujihkn443HHyn4I12QtK3wdw/preset:listing/plain/928350d3fcd92d26c3e104f5db6a4823-2978603823487879797.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/Jn2ADiCBbJf0uLqyKI7354l3zd8yeNa_0BRhtK63Qes/preset:view/plain/8a380f1c6207523286468b450d46faaa-2978603823566617895.jpg",
+                    "thumbnail": "https://cdn.chotot.com/kBcD0jj0Uv_dqIluy-rhd3oLd9KuqWgl2071vEVU75k/preset:listing/plain/8a380f1c6207523286468b450d46faaa-2978603823566617895.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/jDviiV2h_eBBxbHx5ToHpJnPd8-96Gur4CWFYnDL0xw/preset:view/plain/0568159b9470edae2e8b64e3178479a1-2978603823668524322.jpg",
+                    "thumbnail": "https://cdn.chotot.com/_3jGqm4QhJQWVPtpLyXZJXluSTDVF_IExeWdx52RGHo/preset:listing/plain/0568159b9470edae2e8b64e3178479a1-2978603823668524322.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/rHSft6z0iqH2ZCbFetR2dsrNkGGynCHgSTCGETFnJDE/preset:view/plain/246198b2b89c062ed840661a35a8d928-2978603823710676877.jpg",
+                    "thumbnail": "https://cdn.chotot.com/On4_xM5oNRTZ7gxxSTLRdeO3HbAYZUYS1yE73IRMoSU/preset:listing/plain/246198b2b89c062ed840661a35a8d928-2978603823710676877.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/RQ4sZbmr6m9LPqdhIF1951ndN13orzBBz1GO8DMgvJ0/preset:view/plain/928350d3fcd92d26c3e104f5db6a4823-2978603823487879797.jpg",
+                "https://cdn.chotot.com/Jn2ADiCBbJf0uLqyKI7354l3zd8yeNa_0BRhtK63Qes/preset:view/plain/8a380f1c6207523286468b450d46faaa-2978603823566617895.jpg",
+                "https://cdn.chotot.com/jDviiV2h_eBBxbHx5ToHpJnPd8-96Gur4CWFYnDL0xw/preset:view/plain/0568159b9470edae2e8b64e3178479a1-2978603823668524322.jpg",
+                "https://cdn.chotot.com/rHSft6z0iqH2ZCbFetR2dsrNkGGynCHgSTCGETFnJDE/preset:view/plain/246198b2b89c062ed840661a35a8d928-2978603823710676877.jpg",
+                "https://cdn.chotot.com/twfqSoFCES4jCmljo0Y76QirIr8bhdR1Unn5-BCgWQ0/preset:view/plain/53a14b646dfb056ca530572c12f1439d-2978603823803332841.jpg",
+                "https://cdn.chotot.com/m2v0MNuOBRPJiyCYVs2FT6Xw3nOwww3wZKFus88ZrfU/preset:view/plain/2ae1e71a79d12754ce43e716fbfcd9a0-2978603823652034263.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.856544,
+            "list_id": 131207465,
+            "list_time": 1776745972000,
+            "location": "10.856544,106.6143944",
+            "longitude": 106.614395,
+            "mileage": 7,
+            "mileage_v2": 30000,
+            "motorbikebrand": 1,
+            "motorbikemodel": 3,
+            "motorbikeorigin": 4,
+            "motorbiketype": 1,
+            "number_of_images": 6,
+            "orig_list_time": 1773550840000,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2011"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 23800000,
+            "price_string": "23.800.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2011,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/324201",
+                "full_name": "Duy Khương",
+                "live_ads": 6,
+                "sold_ads": 523
+            },
+            "sold_ads": 523,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Ab _ Air Blade Fi Nhập Thái Nguyên Con  BSTP 59119",
+            "thumbnail_image": "https://cdn.chotot.com/rWhF2UKuoBnCEntidN0Ujihkn443HHyn4I12QtK3wdw/preset:listing/plain/928350d3fcd92d26c3e104f5db6a4823-2978603823487879797.jpg",
+            "total_rating": 30,
+            "total_rating_for_seller": 25,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9234,
+            "ward_name": "Phường Trung Mỹ Tây",
+            "ward_name_v3": "Phường Trung Mỹ Tây",
+            "webp_image": "https://cdn.chotot.com/JafPVflpJd4XX6AQ57pulBxW5CmfYL-ARvE0_XldQQI/preset:listing/plain/928350d3fcd92d26c3e104f5db6a4823-2978603823487879797.webp"
+        },
+        {
+            "account_id": 29170290,
+            "account_name": "Huỳnh tuấn khanh",
+            "account_oid": "a5229907bbf03b4ce0e7621cd57fafd1",
+            "ad_features": [],
+            "ad_id": 175577740,
+            "ad_labels": [],
+            "area": 117,
+            "area_name": "Huyện Hóc Môn",
+            "area_v2": 13117,
+            "avatar": "https://cdn.chotot.com/uac2/29170290",
+            "average_rating": 5,
+            "average_rating_for_seller": 5,
+            "body": "máy êm k tiếng động.\nvừa thay 2 lốp mới và nhớt hơn 1 cu\ndàn áo liền lạc hơn 90%",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "5 phút trước",
+            "detail_address": "Nhà Thờ Bà Điểm",
+            "fee_type": [],
+            "full_name": "Huỳnh tuấn khanh",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/Pk1JeiWXxzxPLLEQDnBcTjsyimRZjhYR_l0iDttfHa8/preset:listing/plain/49e55b2719a6b9fb0924b54c40c8a4a4-2980884805724403487.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/DjFQi5IprhfKdSq9wjvyl1vnzLpVNtWBCIQPnq12bWY/preset:view/plain/49e55b2719a6b9fb0924b54c40c8a4a4-2980884805724403487.jpg",
+                    "thumbnail": "https://cdn.chotot.com/Pk1JeiWXxzxPLLEQDnBcTjsyimRZjhYR_l0iDttfHa8/preset:listing/plain/49e55b2719a6b9fb0924b54c40c8a4a4-2980884805724403487.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/_zQGLMrRpaaL-pddJBJbPWgKaYvkP4Bmzr7SPO4ynQc/preset:view/plain/69fa0554dc40b1488b75c3b40441ef14-2980884806006885830.jpg",
+                    "thumbnail": "https://cdn.chotot.com/FrGUiwaKsrmYpDthF0v99gkGggBEMVtljhKWizoklcI/preset:listing/plain/69fa0554dc40b1488b75c3b40441ef14-2980884806006885830.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/uhyg7LsP79dbv_b6cbl8DcKYadUFdX34-eh-LMmAe0g/preset:view/plain/f15d7a027af9659bfc96b327314e97d1-2980884807556608682.jpg",
+                    "thumbnail": "https://cdn.chotot.com/nrSfVm7tKjztwQEfDead6XtMlWPHfFc5NHsQ81b5j8k/preset:listing/plain/f15d7a027af9659bfc96b327314e97d1-2980884807556608682.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/3BoH91XeAPXlJYqQqfWKRUsBpv6_8krFj5WbBp21Dqo/preset:view/plain/93a0a1a19882c191cb08baeca02ec0b3-2980884809667180319.jpg",
+                    "thumbnail": "https://cdn.chotot.com/ZrmJMz7gx06iroio1ab_2tS1kVnA3u4sQdQiVr1T3bo/preset:listing/plain/93a0a1a19882c191cb08baeca02ec0b3-2980884809667180319.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/DjFQi5IprhfKdSq9wjvyl1vnzLpVNtWBCIQPnq12bWY/preset:view/plain/49e55b2719a6b9fb0924b54c40c8a4a4-2980884805724403487.jpg",
+                "https://cdn.chotot.com/_zQGLMrRpaaL-pddJBJbPWgKaYvkP4Bmzr7SPO4ynQc/preset:view/plain/69fa0554dc40b1488b75c3b40441ef14-2980884806006885830.jpg",
+                "https://cdn.chotot.com/uhyg7LsP79dbv_b6cbl8DcKYadUFdX34-eh-LMmAe0g/preset:view/plain/f15d7a027af9659bfc96b327314e97d1-2980884807556608682.jpg",
+                "https://cdn.chotot.com/3BoH91XeAPXlJYqQqfWKRUsBpv6_8krFj5WbBp21Dqo/preset:view/plain/93a0a1a19882c191cb08baeca02ec0b3-2980884809667180319.jpg",
+                "https://cdn.chotot.com/y-sTq9Fss0XxvwcVeYiv4w3zIRc2xsBtAyAge7Q_R0k/preset:view/plain/73e9c48c7656f496b9c6abf3bc699e98-2980884809817149875.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.841164,
+            "list_id": 131955711,
+            "list_time": 1776745946000,
+            "location": "10.8411638,106.5967126",
+            "longitude": 106.59671,
+            "mileage": 37,
+            "mileage_v2": 676194,
+            "motorbikebrand": 4,
+            "motorbikemodel": 57,
+            "motorbiketype": 1,
+            "number_of_images": 5,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2012"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 3700000,
+            "price_string": "3.700.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2012,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/29170290",
+                "full_name": "Huỳnh tuấn khanh",
+                "live_ads": 3,
+                "sold_ads": 25
+            },
+            "sold_ads": 25,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Suzuki Nâu Đã sử dụng",
+            "thumbnail_image": "https://cdn.chotot.com/Pk1JeiWXxzxPLLEQDnBcTjsyimRZjhYR_l0iDttfHa8/preset:listing/plain/49e55b2719a6b9fb0924b54c40c8a4a4-2980884805724403487.jpg",
+            "total_rating": 3,
+            "total_rating_for_seller": 3,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9508,
+            "ward_name": "Xã Bà Điểm",
+            "ward_name_v3": "Xã Bà Điểm",
+            "webp_image": "https://cdn.chotot.com/b9NxXW2I6CqqP6PMG7isEdegQaI1FJpUHnOKbAwsNgw/preset:listing/plain/49e55b2719a6b9fb0924b54c40c8a4a4-2980884805724403487.webp"
+        },
+        {
+            "account_id": 4538806,
+            "account_name": "Vestan",
+            "account_oid": "aa452ef53179c8fc323c15db8060eca2",
+            "ad_features": [],
+            "ad_id": 175102593,
+            "ad_labels": [],
+            "area": 100,
+            "area_name": "Quận 5",
+            "area_v2": 13100,
+            "avatar": "https://cdn.chotot.com/uac2/4538806",
+            "average_rating": 4.7,
+            "average_rating_for_seller": 4.4,
+            "body": "GTS Super 300 Quasar Notte 2019\n\n58 Măm Trầu để sở hữu em nó đa tạ",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 1,
+            "date": "5 phút trước",
+            "fee_type": [],
+            "full_name": "Vestan",
+            "giveaway": false,
+            "has_video": true,
+            "image": "https://cdn.chotot.com/BOPwC9I0oWG6BeQfgNvabxtklQOOz6IwJ8s9ogUoBzg/preset:listing/plain/8b5ccb7fed145a39a0f836d7e03da448-2977910873222949178.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/4kRybqzCgXcxUPE0yU50d3H9MGe8B0QEYi3vTatFoH0/preset:view/plain/8b5ccb7fed145a39a0f836d7e03da448-2977910873222949178.jpg",
+                    "thumbnail": "https://cdn.chotot.com/BOPwC9I0oWG6BeQfgNvabxtklQOOz6IwJ8s9ogUoBzg/preset:listing/plain/8b5ccb7fed145a39a0f836d7e03da448-2977910873222949178.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/PVrCs_MtZquRZVYGgAvQwUGdd6NmbyNLURcECvfHc0M/preset:view/plain/0ac51415a53bacbcb49feee46f20415d-2977910876542983878.jpg",
+                    "thumbnail": "https://cdn.chotot.com/Z5Zf5y7CNrH2gWkM_63v3TpblsNTBC1t7S922WGYzPw/preset:listing/plain/0ac51415a53bacbcb49feee46f20415d-2977910876542983878.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/qkBC10lT6sm2FQD-q3GR2pYRutRdpJp63aYFT7-pTCM/preset:view/plain/255a5270f0ba3d46d23f9cac6c565337-2977910876308037318.jpg",
+                    "thumbnail": "https://cdn.chotot.com/02_-X-26jRh902LNwEaF7Nf1Nfxc8CudUQ5noty8A6I/preset:listing/plain/255a5270f0ba3d46d23f9cac6c565337-2977910876308037318.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/IuCtXTtbR7tr8RDyhnPyTYAS4ub74cjbgOCLJRwr-Sc/preset:view/plain/5f751346f16b2a4f08a2cfa82eb00520-2977910876878593734.jpg",
+                    "thumbnail": "https://cdn.chotot.com/hyONSYqYw4ozdKE4WOg9h93Idab2JiR_JozpkkkUqXI/preset:listing/plain/5f751346f16b2a4f08a2cfa82eb00520-2977910876878593734.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/4kRybqzCgXcxUPE0yU50d3H9MGe8B0QEYi3vTatFoH0/preset:view/plain/8b5ccb7fed145a39a0f836d7e03da448-2977910873222949178.jpg",
+                "https://cdn.chotot.com/PVrCs_MtZquRZVYGgAvQwUGdd6NmbyNLURcECvfHc0M/preset:view/plain/0ac51415a53bacbcb49feee46f20415d-2977910876542983878.jpg",
+                "https://cdn.chotot.com/qkBC10lT6sm2FQD-q3GR2pYRutRdpJp63aYFT7-pTCM/preset:view/plain/255a5270f0ba3d46d23f9cac6c565337-2977910876308037318.jpg",
+                "https://cdn.chotot.com/IuCtXTtbR7tr8RDyhnPyTYAS4ub74cjbgOCLJRwr-Sc/preset:view/plain/5f751346f16b2a4f08a2cfa82eb00520-2977910876878593734.jpg",
+                "https://cdn.chotot.com/N-yLes3erLhGgut__4jJkzOVdumkVnNCi67Sgax7BEQ/preset:view/plain/b2bfb3d15d8504d483f7d7b40935020f-2977910875419377442.jpg",
+                "https://cdn.chotot.com/Z95x3aBW3FjFxzUe4mF0L5Q3xlt9zwi6VmPA63BwWy4/preset:view/plain/660e177c30ad22e3c5e7008f3ab9c6bf-2977910875788607266.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": true,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.753304,
+            "list_id": 131547373,
+            "list_time": 1776745922000,
+            "location": "10.7533033,106.683662",
+            "longitude": 106.68366,
+            "mileage": 4,
+            "mileage_v2": 15000,
+            "motorbikebrand": 3,
+            "motorbikecapacity": 4,
+            "motorbikemodel": 85,
+            "motorbiketype": 1,
+            "number_of_images": 6,
+            "orig_list_time": 1774973630000,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2019"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 58000000,
+            "price_string": "58.000.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2019,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/4538806",
+                "full_name": "Vestan",
+                "live_ads": 8,
+                "sold_ads": 692
+            },
+            "shop": {
+                "address": "15 Đường Nguyễn Biểu, Phường 1, Quận 5, Hồ Chí Minh, Việt Nam",
+                "alias": "ZBvYb2TmwXOqTkZ",
+                "createdDate": "1680696336",
+                "isVerified": true,
+                "modifiedDate": 1776672313,
+                "name": "VESTAN",
+                "profileImageUrl": "https://cdn.chotot.com/E2C9qt126JbV9GkSt_t8CU3RoTAczB1c70E7AxWMccc/preset:shopava/plain/f6b8545c9f86c417a355a40e9f059b3d-2819740514702845861.jpg",
+                "service_type": "membership",
+                "shopsCategoriesRelationships": [
+                    {
+                        "categoryId": 2000
+                    }
+                ],
+                "status": "accepted",
+                "urls": [
+                    {
+                        "url": "vestan"
+                    }
+                ]
+            },
+            "shop_alias": "ZBvYb2TmwXOqTkZ",
+            "sold_ads": 692,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "GTS Super 300 Quasar Notte 2019",
+            "thumbnail_image": "https://cdn.chotot.com/BOPwC9I0oWG6BeQfgNvabxtklQOOz6IwJ8s9ogUoBzg/preset:listing/plain/8b5ccb7fed145a39a0f836d7e03da448-2977910873222949178.jpg",
+            "total_rating": 19,
+            "total_rating_for_seller": 18,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "vehicleguarantee": 2,
+            "videos": [
+                {
+                    "gif_url": "https://videodelivery.net/4a93496cfbbb4c4dce16c59349b7372a/thumbnails/thumbnail.gif?width=144&height=216&duration=3s&fps=15&fit=crop",
+                    "id": "4a93496cfbbb4c4dce16c59349b7372a",
+                    "thumbnail": "https://videodelivery.net/4a93496cfbbb4c4dce16c59349b7372a/thumbnails/thumbnail.jpg",
+                    "url": "https://videodelivery.net/4a93496cfbbb4c4dce16c59349b7372a/manifest/video.m3u8",
+                    "view_count": 156
+                }
+            ],
+            "ward": 9419,
+            "ward_name": "Phường 1",
+            "ward_name_v3": "Phường Chợ Quán",
+            "webp_image": "https://cdn.chotot.com/qk7vsZDtHnv22mote5-x5n32gVUy1PdOhS-sXB82vgQ/preset:listing/plain/8b5ccb7fed145a39a0f836d7e03da448-2977910873222949178.webp"
+        },
+        {
+            "account_id": 19602159,
+            "account_name": "Tấn Đạt",
+            "account_oid": "c814c81999969a67565fb7f91e123e3b",
+            "ad_features": [],
+            "ad_id": 171047477,
+            "ad_labels": [],
+            "area": 103,
+            "area_name": "Quận 8",
+            "area_v2": 13103,
+            "avatar": "https://cdn.chotot.com/uac2/19602159",
+            "average_rating": 4.9,
+            "average_rating_for_seller": 4.8,
+            "body": "#CREAX 50cc 2022 KHÔNG CẦN BẰNG LÁI ... Ngoại Hình Đẹp ... Cái Máy Gin Siêu Êm ... BSTP Chính Chủ Còn Ủy Quyền ... Chức Năng Đầy Đủ \n\nTrả_Trước : Chỉ Từ 8🍠8 Nhận Xe Ngay\n\nBAO_NỢ_XẤU_KHÔNG_PHÍ_HỒ_SƠ\n\n💥 Bảo_Hành_Đầy_Đủ\n💥 Bao_Quay_Đầu_Cho_AC\n\n☎️ : ***",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "6 phút trước",
+            "fee_type": [],
+            "full_name": "Tấn Đạt",
+            "image": "https://cdn.chotot.com/-JZ0p0iuXOoX03AQAGwwKZbB7NYmywOQzbfPHDHjRqU/preset:listing/plain/a4cef77871978a4a8e46c6d1d7139b8d-2951347998696221483.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/rBP8065hLWeg2iMbf_iC1tiQAuhZgQJUXfXkyH19tp4/preset:view/plain/a4cef77871978a4a8e46c6d1d7139b8d-2951347998696221483.jpg",
+                    "thumbnail": "https://cdn.chotot.com/-JZ0p0iuXOoX03AQAGwwKZbB7NYmywOQzbfPHDHjRqU/preset:listing/plain/a4cef77871978a4a8e46c6d1d7139b8d-2951347998696221483.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/Qhvq4zy9Xe1bBNuQPoE0NLQllw4EdygauoBobsP2aVI/preset:view/plain/9d9ab6473236e8df8633d2e6d88e059c-2951347997811464200.jpg",
+                    "thumbnail": "https://cdn.chotot.com/XxwDFTHhgblk9h2uzvGmfBXT_nHibJ2C3M0S5c4YHXo/preset:listing/plain/9d9ab6473236e8df8633d2e6d88e059c-2951347997811464200.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/RrWVHqUUEbQyAlfvL8f2gujdaM43f8Ogbj4JRfPkme0/preset:view/plain/8674540b33b50233ab3a61517a705ee5-2951347996568144225.jpg",
+                    "thumbnail": "https://cdn.chotot.com/GZuM7vKePuFVjndt32WF1uaoFE87hSas15MdE7QH3po/preset:listing/plain/8674540b33b50233ab3a61517a705ee5-2951347996568144225.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/oboHtN0ARuMwhvWT4G-N9Zy4m-vKPn6kwwD3oQvD82Q/preset:view/plain/28bfc87812697ff2fb8aac0a8bfb7717-2951347999479802116.jpg",
+                    "thumbnail": "https://cdn.chotot.com/s25hPhm7jPb9BnyI3ai73LAsrB_LK-W8o38dUwMys1k/preset:listing/plain/28bfc87812697ff2fb8aac0a8bfb7717-2951347999479802116.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/rBP8065hLWeg2iMbf_iC1tiQAuhZgQJUXfXkyH19tp4/preset:view/plain/a4cef77871978a4a8e46c6d1d7139b8d-2951347998696221483.jpg",
+                "https://cdn.chotot.com/Qhvq4zy9Xe1bBNuQPoE0NLQllw4EdygauoBobsP2aVI/preset:view/plain/9d9ab6473236e8df8633d2e6d88e059c-2951347997811464200.jpg",
+                "https://cdn.chotot.com/RrWVHqUUEbQyAlfvL8f2gujdaM43f8Ogbj4JRfPkme0/preset:view/plain/8674540b33b50233ab3a61517a705ee5-2951347996568144225.jpg",
+                "https://cdn.chotot.com/oboHtN0ARuMwhvWT4G-N9Zy4m-vKPn6kwwD3oQvD82Q/preset:view/plain/28bfc87812697ff2fb8aac0a8bfb7717-2951347999479802116.jpg",
+                "https://cdn.chotot.com/l69eIgHB10JZEpg0cVK6i8osen_0PWe2LFFCLJPYWMQ/preset:view/plain/07dbce337f28b1bd67fc90f4f8f0fb9e-2951347999173274649.jpg",
+                "https://cdn.chotot.com/6eUhXNCJa4GfAOOZkTR0H_JnGxhs4e4EPUYGIRY6L8M/preset:view/plain/16b2760028104ac0b64efe415d56c39b-2951347997291041853.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.74274,
+            "list_id": 128055974,
+            "list_time": 1776745891000,
+            "location": "10.7427393,106.677766",
+            "longitude": 106.677765,
+            "mileage": 2,
+            "mileage_v2": 6789,
+            "motorbikebrand": 34,
+            "motorbikecapacity": 1,
+            "motorbikemodel": 275,
+            "motorbiketype": 1,
+            "number_of_images": 6,
+            "orig_list_time": 1775184423000,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2022"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 14800000,
+            "price_string": "14.800.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2022,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/19602159",
+                "full_name": "Tấn Đạt",
+                "live_ads": 83,
+                "sold_ads": 247
+            },
+            "sold_ads": 247,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "❤️ TAY GA 50cc CREAX 2022, BSTP 9Chủ, GÓP",
+            "thumbnail_image": "https://cdn.chotot.com/-JZ0p0iuXOoX03AQAGwwKZbB7NYmywOQzbfPHDHjRqU/preset:listing/plain/a4cef77871978a4a8e46c6d1d7139b8d-2951347998696221483.jpg",
+            "total_rating": 60,
+            "total_rating_for_seller": 59,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9447,
+            "ward_name": "Phường 4",
+            "ward_name_v3": "Phường Chánh Hưng",
+            "webp_image": "https://cdn.chotot.com/5IBrAcwn3iluyq3uFvCBZTeoaXZKkYQ44hJIA-JZKaI/preset:listing/plain/a4cef77871978a4a8e46c6d1d7139b8d-2951347998696221483.webp"
+        },
+        {
+            "account_id": 60943,
+            "account_name": "NGUYỄN VĂN TRỊNH",
+            "account_oid": "118b8c3a0d20e1382d15f6f804b4c394",
+            "ad_features": [],
+            "ad_id": 175308524,
+            "ad_labels": [],
+            "area": 112,
+            "area_name": "Quận Tân Bình",
+            "area_v2": 13112,
+            "avatar": "https://cdn.chotot.com/uac2/60943",
+            "average_rating": 4.9,
+            "average_rating_for_seller": 4.7,
+            "body": "✅mình cần bán vespa 125 ABS biển số thành phố\n✅xe đẹp máy nguyên zin bảo hành 5000km\n✅xe chính chủ shop bán bao công chứng uỷ quyền\n➡️hỗ trợ trả góp qua các kênh ngân hàng\n➡️hỗ trợ quẹt thẻ tín dụng chuyển đổi trả góp\n➡️hỗ trợ nợ xấu hộ khẩu tỉnh và thành phố\n✅hồ sơ cần đủ 20 tuổi trả trước 30% giá trị xe\n🅰️yêu cầu không bị nợ xấu hay trả chậm ngân hàng\n🅰️không dư nợ tín dụng qua cao vay nhiều tổ chức\n❤️mua bán trao đổi các loại xe số tỉnh&thành phố\n✅hỗ trợ thu hồi biển số sang tên bấm số mới số đấu giá\n❇️oto#moto#xe máy#xe điện\n🏪địa chỉ 168 ni sư huỳnh liên,phường  10, quận tân bình, nay là phường bảy hiền,TP,HCM",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "6 phút trước",
+            "fee_type": [],
+            "full_name": "TRỊNH NHÀ PHỐ",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/i5fH5YbISsCVtxflLaMYNy5yUbW-pfvN2OjWGisB0EE/preset:listing/plain/7dc2cbf0fcd626b5c3f2b32570a3d961-2979174516669928593.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/o-L9TJPgNpUrLeePpELfPQG3B2vsd4fctb66XeUIeQU/preset:view/plain/7dc2cbf0fcd626b5c3f2b32570a3d961-2979174516669928593.jpg",
+                    "thumbnail": "https://cdn.chotot.com/i5fH5YbISsCVtxflLaMYNy5yUbW-pfvN2OjWGisB0EE/preset:listing/plain/7dc2cbf0fcd626b5c3f2b32570a3d961-2979174516669928593.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/ffQii_vE2Lv4PADbQUDQQuaP6WwnK6orHj-m4Z1YTds/preset:view/plain/d4d662cb48e9dc1fdafbad64274aa994-2979174515942711846.jpg",
+                    "thumbnail": "https://cdn.chotot.com/PNqplXz5nTZe3LUgfCXBCJ8G4nqF0TXkD81jRYMAlRs/preset:listing/plain/d4d662cb48e9dc1fdafbad64274aa994-2979174515942711846.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/iAMPAwahsAq36ZloBvao0zp_GQClQnzY0YBzGSUzm7w/preset:view/plain/6baa4db82a093ef9e77347def7edf92d-2979174516440533621.jpg",
+                    "thumbnail": "https://cdn.chotot.com/eRLHFCf1eLzSEFe-z-jJBY3TJePgPFUE10PHXFQtVTc/preset:listing/plain/6baa4db82a093ef9e77347def7edf92d-2979174516440533621.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/aLiMbmZqQ7vPZFzkc8n7yAzinGnyzCGPXmytSiXO-Jo/preset:view/plain/ddf342d4057f93c0477d1a5e83ee27a1-2979174516340442903.jpg",
+                    "thumbnail": "https://cdn.chotot.com/6jRIK1oWCDOYHm-9GAdDuC9kVX5jc9DB3jTfFpBPpJg/preset:listing/plain/ddf342d4057f93c0477d1a5e83ee27a1-2979174516340442903.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/o-L9TJPgNpUrLeePpELfPQG3B2vsd4fctb66XeUIeQU/preset:view/plain/7dc2cbf0fcd626b5c3f2b32570a3d961-2979174516669928593.jpg",
+                "https://cdn.chotot.com/ffQii_vE2Lv4PADbQUDQQuaP6WwnK6orHj-m4Z1YTds/preset:view/plain/d4d662cb48e9dc1fdafbad64274aa994-2979174515942711846.jpg",
+                "https://cdn.chotot.com/iAMPAwahsAq36ZloBvao0zp_GQClQnzY0YBzGSUzm7w/preset:view/plain/6baa4db82a093ef9e77347def7edf92d-2979174516440533621.jpg",
+                "https://cdn.chotot.com/aLiMbmZqQ7vPZFzkc8n7yAzinGnyzCGPXmytSiXO-Jo/preset:view/plain/ddf342d4057f93c0477d1a5e83ee27a1-2979174516340442903.jpg",
+                "https://cdn.chotot.com/CGM-SW_gxuURYuLEdmZ4hchot5IBplXkGc-ax0eThKU/preset:view/plain/b7081ccc6094ddc215a3f8a20d53ca4d-2979174515865684360.jpg",
+                "https://cdn.chotot.com/7gF06Ofce96MorlmgSHznAlcYPCQFJfkt29J5MX5Ssg/preset:view/plain/16ff260659ece90414248b166e59558e-2979174515912541854.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.782636,
+            "list_id": 131724133,
+            "list_time": 1776745891000,
+            "location": "10.7826359,106.645341",
+            "longitude": 106.64534,
+            "mileage": 4,
+            "mileage_v2": 18000,
+            "motorbikebrand": 3,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 80,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 6,
+            "orig_list_time": 1775726596000,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2020"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 48500000,
+            "price_string": "48.500.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2020,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/60943",
+                "full_name": "TRỊNH NHÀ PHỐ",
+                "live_ads": 62,
+                "sold_ads": 1603
+            },
+            "shop": {
+                "address": "Đường Ni Sư Huỳnh Liên, Phường 10, Quận Tân Bình, Thành phố Hồ Chí Minh, Việt Nam",
+                "alias": "quKcGYwnVg5kY67",
+                "createdDate": "1638950630",
+                "isVerified": true,
+                "modifiedDate": 1775811613,
+                "name": "Xe máy Trịnh Đăng",
+                "profileImageUrl": "https://cdn.chotot.com/pPL9Jvn25mdj-bdcWFQ9JHXrB04HARLIvpkZeepP9oQ/preset:shopava/plain/95409ae6d2b06b0fbf11bb80e81e8814-2834467525556295198.jpg",
+                "service_type": "membership",
+                "shopsCategoriesRelationships": [
+                    {
+                        "categoryId": 2000
+                    }
+                ],
+                "status": "accepted",
+                "urls": [
+                    {
+                        "url": "xemaytrinhdang"
+                    }
+                ]
+            },
+            "shop_alias": "quKcGYwnVg5kY67",
+            "sold_ads": 1603,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Piaggio Vespa 125 ABS hỗ trợ góp.hỗ trợ nợ xấu",
+            "thumbnail_image": "https://cdn.chotot.com/i5fH5YbISsCVtxflLaMYNy5yUbW-pfvN2OjWGisB0EE/preset:listing/plain/7dc2cbf0fcd626b5c3f2b32570a3d961-2979174516669928593.jpg",
+            "total_rating": 95,
+            "total_rating_for_seller": 94,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9308,
+            "ward_name": "Phường 10",
+            "ward_name_v3": "Phường Bảy Hiền",
+            "webp_image": "https://cdn.chotot.com/OoJuW_-vsMer7MUolJWZVVY0fHzz59p2hGRVoZNDA8w/preset:listing/plain/7dc2cbf0fcd626b5c3f2b32570a3d961-2979174516669928593.webp"
+        },
+        {
+            "account_id": 11292639,
+            "account_name": "Xe Máy Trường Thịnh",
+            "account_oid": "020d6cbdb42a80c3763cd875d23fbacc",
+            "ad_features": [],
+            "ad_id": 175494588,
+            "ad_labels": [],
+            "area": 119,
+            "area_name": "Thành phố Thủ Đức",
+            "area_v2": 13119,
+            "avatar": "https://cdn.chotot.com/uac2/11292639",
+            "average_rating": 4.7,
+            "average_rating_for_seller": 4.7,
+            "body": "🌈 Honda Sh 160i Abs 2024 #BS69AE-10142 Chính Chủ Sang Tên Toàn Quốc\n\n💸 Dzá E Nó : 98,500₫\n🔰 Góp Qua Bank 30% Chỉ Cần Cccd\n🔰 Góp Cửa Hàng TT 50tr ( Bao Nợ 6 )\n\n➖ Máy 160 Nguyên Zin Thì Thầm\n➖ Xe Đẹp Như Mới Full Phụ Kiện\n➖ Odo 3.716Km Cốt Bánh Trước Sau Chưa Mở\n➖ Bh Máy Móc 2 Năm Hoặc 20.000km\n➖ Mua Bán Trao Đổi Mọi Loại Xe\n\n☎️ *** ( XM Trường Thịnh )\n🏡 139 Đường B Trưng Trắc F. Hiệp Bình Thủ Đức",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 1,
+            "date": "6 phút trước",
+            "fee_type": [],
+            "full_name": "Xe Máy Trường Thịnh",
+            "giveaway": false,
+            "has_video": true,
+            "image": "https://cdn.chotot.com/FO0Ssd0sTQ4zk6BrUmr4HTyUOPAdyUBxkgdsL4us_tI/preset:listing/plain/0c8752cb8b25f5d240d50ca940925ff8-2980330128180444202.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/9bUf_FPKOe0snBniulbIMkL7th0PVqCYhqMxxRZQ7lI/preset:view/plain/0c8752cb8b25f5d240d50ca940925ff8-2980330128180444202.jpg",
+                    "thumbnail": "https://cdn.chotot.com/FO0Ssd0sTQ4zk6BrUmr4HTyUOPAdyUBxkgdsL4us_tI/preset:listing/plain/0c8752cb8b25f5d240d50ca940925ff8-2980330128180444202.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/AWssnWkTViMoKBjA1Untlmg2udxV2DvSFa2pfOsebyQ/preset:view/plain/5a6e1c3ab47711e96fb6ab110fdbb1c9-2980330128725570539.jpg",
+                    "thumbnail": "https://cdn.chotot.com/BDERTmoXzsDWhSQg1lnpaT97CxdwxZgK8JMSEIoAuxU/preset:listing/plain/5a6e1c3ab47711e96fb6ab110fdbb1c9-2980330128725570539.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/Da-5yAGVzcA06JZJ0f-Kti70ufZXbm5okCREwsXLlrk/preset:view/plain/374892d6542c5a71656ac0a51a705e8b-2980330128560194325.jpg",
+                    "thumbnail": "https://cdn.chotot.com/-4vNqH6qiE1YbgsSNP6P31E5ejD7dSIPrXbELTy9YnQ/preset:listing/plain/374892d6542c5a71656ac0a51a705e8b-2980330128560194325.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/z-QkRxXfHMyeah52xSO_ccsnlW-3ch9vEvfqEaudnf0/preset:view/plain/20a63aaff9a374c6c0eea2d8b7be622f-2980330128313006487.jpg",
+                    "thumbnail": "https://cdn.chotot.com/K-gtDUlKszKrZEknxiyIgMkdOm2M0-WD1BHugLczLqg/preset:listing/plain/20a63aaff9a374c6c0eea2d8b7be622f-2980330128313006487.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/9bUf_FPKOe0snBniulbIMkL7th0PVqCYhqMxxRZQ7lI/preset:view/plain/0c8752cb8b25f5d240d50ca940925ff8-2980330128180444202.jpg",
+                "https://cdn.chotot.com/AWssnWkTViMoKBjA1Untlmg2udxV2DvSFa2pfOsebyQ/preset:view/plain/5a6e1c3ab47711e96fb6ab110fdbb1c9-2980330128725570539.jpg",
+                "https://cdn.chotot.com/Da-5yAGVzcA06JZJ0f-Kti70ufZXbm5okCREwsXLlrk/preset:view/plain/374892d6542c5a71656ac0a51a705e8b-2980330128560194325.jpg",
+                "https://cdn.chotot.com/z-QkRxXfHMyeah52xSO_ccsnlW-3ch9vEvfqEaudnf0/preset:view/plain/20a63aaff9a374c6c0eea2d8b7be622f-2980330128313006487.jpg",
+                "https://cdn.chotot.com/4jF1QrqdEC4pDBDkyZbm_CB7fvAx7941V6UAMRYbFmc/preset:view/plain/6778160162fc5908ae96adadc823c6e0-2980330128801938722.jpg",
+                "https://cdn.chotot.com/U18HmqEF5e_cs0NDKbN_nNiz-QgpKk-sc2kR8Qcr078/preset:view/plain/399c8227979487801a7e9afbe9033f7e-2980330128669826535.jpg",
+                "https://cdn.chotot.com/NXyxqZ91WiwHm2eV8yKxwNJWqfDJBlkwsGAxQI6XkU0/preset:view/plain/27c07bbd66facbffe70ce0e3842755b2-2980330128861305880.jpg",
+                "https://cdn.chotot.com/7t-Xiu5i0NN7wtx-M5xJPjPtd5mdx7kHCd4d6zwIOcY/preset:view/plain/881c9fc18cfc877b4377227ba1568a04-2980330128795166752.jpg",
+                "https://cdn.chotot.com/TDZ8CIqLlYOK3Ajxmb8Vh6MoEWT2G79McyIqnDih1eY/preset:view/plain/655832ef0383d15d4bfeee34988d7e85-2980330129070953985.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.833995,
+            "list_id": 131884202,
+            "list_time": 1776745871000,
+            "location": "10.8339953,106.7264125",
+            "longitude": 106.72641,
+            "mileage": 1,
+            "mileage_v2": 3716,
+            "motorbikebrand": 1,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 19,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 9,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2024"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 98500000,
+            "price_string": "98.500.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2024,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/11292639",
+                "full_name": "Xe Máy Trường Thịnh",
+                "live_ads": 33,
+                "sold_ads": 403
+            },
+            "shop": {
+                "address": "Đường B, Phường Hiệp Bình Chánh, Thành phố Thủ Đức, Thành phố Hồ Chí Minh, Việt Nam",
+                "alias": "hnAfH6vKtLyB77Q",
+                "createdDate": "1679141190",
+                "modifiedDate": 1768656252,
+                "name": "Cửa hàng Xe Máy Cũ Trường Thịnh 😘",
+                "profileImageUrl": "https://cdn.chotot.com/ec1YP0fRALRzY4DV1M8Nf7GptBjkHSIEbOzs3GC3tto/preset:shopava/plain/5ee138e4c6b49d9f0068001404c5ed3b-2963328341900471169.jpg",
+                "service_type": "standalone",
+                "shopsCategoriesRelationships": [
+                    {
+                        "categoryId": 2000
+                    }
+                ],
+                "status": "accepted",
+                "urls": [
+                    {
+                        "url": "cuahangxemaycutruongthinh"
+                    }
+                ]
+            },
+            "shop_alias": "hnAfH6vKtLyB77Q",
+            "sold_ads": 403,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "🌈 Sh 160i Abs 2024 Trắng 3.716km - Góp 50% Bao Đậu",
+            "thumbnail_image": "https://cdn.chotot.com/FO0Ssd0sTQ4zk6BrUmr4HTyUOPAdyUBxkgdsL4us_tI/preset:listing/plain/0c8752cb8b25f5d240d50ca940925ff8-2980330128180444202.jpg",
+            "total_rating": 14,
+            "total_rating_for_seller": 14,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "vehicleguarantee": 5,
+            "videos": [
+                {
+                    "gif_url": "https://videodelivery.net/d9d291050fa00d100912d44b2ac0db1d/thumbnails/thumbnail.gif?width=144&height=216&duration=3s&fps=15&fit=crop",
+                    "id": "d9d291050fa00d100912d44b2ac0db1d",
+                    "thumbnail": "https://videodelivery.net/d9d291050fa00d100912d44b2ac0db1d/thumbnails/thumbnail.jpg",
+                    "url": "https://videodelivery.net/d9d291050fa00d100912d44b2ac0db1d/manifest/video.m3u8",
+                    "view_count": 19
+                }
+            ],
+            "ward": 9244,
+            "ward_name": "Phường Hiệp Bình Chánh (Quận Thủ Đức cũ)",
+            "ward_name_v3": "Phường Hiệp Bình",
+            "webp_image": "https://cdn.chotot.com/Op19eP1eZhjHVZXrMQODY3rgeK_8cuwYQ5RDpOY615w/preset:listing/plain/0c8752cb8b25f5d240d50ca940925ff8-2980330128180444202.webp"
+        },
+        {
+            "account_id": 28014454,
+            "account_name": "Phạm Ân",
+            "account_oid": "43de9c9a904a047a60e4eae234ebe461",
+            "ad_features": [],
+            "ad_id": 175540758,
+            "ad_labels": [],
+            "area": 110,
+            "area_name": "Quận Gò Vấp",
+            "area_v2": 13110,
+            "avatar": "https://cdn.chotot.com/uac2/28014454",
+            "body": "Honda PCX 125 đời 2018 – chính chủ, giấy tờ đầy đủ\nHỗ trợ sang tên\n\n📌 Tình trạng\n✅ Máy móc nguyên zin, chạy êm \n✅ Đã kiểm tra kỹ thuật, máy nổ lạnh đều, đề zin\n✅ Phuộc – phanh – lốp – đèn đầy đủ, hoạt động tốt\n✅ Hỗ trợ test xe trước khi nhận\n________________________________________\n💰 Giá bán: 41tr ( có thương lượng)\n📍 Vị trí xem xe:  855 Quang Trung, Gò Vấp, Hồ Chí Minh\n________________________________________\n📜 Chính sách bảo hành & đổi trả\n🔧 Bảo hành 6 tháng \n↩️ Đổi trả trong 6 ngày nếu phát hiện lỗi kỹ thuật do người bán\n📞 Hỗ trợ tư vấn kỹ thuật miễn phí sau mua ",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 1,
+            "date": "6 phút trước",
+            "detail_address": "855 Quang Trung",
+            "fee_type": [],
+            "full_name": "Phạm Ân",
+            "has_video": true,
+            "image": "https://cdn.chotot.com/s_tTSXYUnthFKm5KUhvGQyDdGxcF2DB5QHhF1zLPvQ4/preset:listing/plain/b9262bea8aed59fe88d2a02e17c2d81e-2980633003068501251.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/djKcr8Jp94L_a-7V-HyATAmaGX8BSJTckLBnD8Wz1wU/preset:view/plain/b9262bea8aed59fe88d2a02e17c2d81e-2980633003068501251.jpg",
+                    "thumbnail": "https://cdn.chotot.com/s_tTSXYUnthFKm5KUhvGQyDdGxcF2DB5QHhF1zLPvQ4/preset:listing/plain/b9262bea8aed59fe88d2a02e17c2d81e-2980633003068501251.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/WbEUiBUv94BgEXiqHIv__KJQOeGsE-UL-xpBeO84Rzc/preset:view/plain/92f4e0446d227d2b346af7a26cb479e5-2980633003271539809.jpg",
+                    "thumbnail": "https://cdn.chotot.com/lmxySuSC4r8HksMqcVZQTQktEjDEDk7rI3WuvNnvnn4/preset:listing/plain/92f4e0446d227d2b346af7a26cb479e5-2980633003271539809.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/tUAsVewrlWM6b0Av4NLQ8Ig_MhIn736D992BSQEKgPE/preset:view/plain/17ad4b94c7f33281c6930c09015df06b-2980633002912798603.jpg",
+                    "thumbnail": "https://cdn.chotot.com/_wYD2GJyUH54FadAr6HryuoLGqZkgNf_CKLes5Xbzpc/preset:listing/plain/17ad4b94c7f33281c6930c09015df06b-2980633002912798603.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/D4TyCfD7jp0THeOupvd2RP2XXtB9IT2oJq3RBIFxYbE/preset:view/plain/5c402d68bf316ce028884eae7a469402-2980633002927876898.jpg",
+                    "thumbnail": "https://cdn.chotot.com/JK-DgsX2c0ys92HkQRJphKSEaeQkVVvE3OzcgMbzS7o/preset:listing/plain/5c402d68bf316ce028884eae7a469402-2980633002927876898.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/djKcr8Jp94L_a-7V-HyATAmaGX8BSJTckLBnD8Wz1wU/preset:view/plain/b9262bea8aed59fe88d2a02e17c2d81e-2980633003068501251.jpg",
+                "https://cdn.chotot.com/WbEUiBUv94BgEXiqHIv__KJQOeGsE-UL-xpBeO84Rzc/preset:view/plain/92f4e0446d227d2b346af7a26cb479e5-2980633003271539809.jpg",
+                "https://cdn.chotot.com/tUAsVewrlWM6b0Av4NLQ8Ig_MhIn736D992BSQEKgPE/preset:view/plain/17ad4b94c7f33281c6930c09015df06b-2980633002912798603.jpg",
+                "https://cdn.chotot.com/D4TyCfD7jp0THeOupvd2RP2XXtB9IT2oJq3RBIFxYbE/preset:view/plain/5c402d68bf316ce028884eae7a469402-2980633002927876898.jpg",
+                "https://cdn.chotot.com/xYywj1rLbG-o6bkFBpOtZ0UtyMrpdCf8GEFSxb6DKgg/preset:view/plain/a2d4a76e891890627415cc5f0e12d1b9-2980633002989759002.jpg",
+                "https://cdn.chotot.com/q0Ryk4UrEmcU8FQwGKBUjg894i0egyLw-RTiEuf_JOQ/preset:view/plain/de2bfdde6c6556a7b83a7ecbea96a749-2980633003026570220.jpg",
+                "https://cdn.chotot.com/AyjvmfA_N2-u7eEEMmDAdkgbfx9dt99N5k7RoGNePMU/preset:view/plain/706bd8c0d86ad217bd8115ebd42bd8fa-2980633003255767376.jpg",
+                "https://cdn.chotot.com/NPxhTEOhVBOSavnAWUNJq7ZXqy1iMRV1K9vjmHpXZFo/preset:view/plain/d9c8ad83c578ef79770d762e30ae21ae-2980633002826503682.jpg",
+                "https://cdn.chotot.com/D5qB6N_-rmMqOjOp-lx0HUVMEjBK8ZAmgTLHhfwO8-A/preset:view/plain/39ad7292332f77d50d6807938e61a266-2980633002977424819.jpg",
+                "https://cdn.chotot.com/Sbbx30W4687PMxqYDRibxbu4w9JcmNTqnLAfB7jObdk/preset:view/plain/0999f179556b7456a297935acf457442-2980633003103386455.jpg",
+                "https://cdn.chotot.com/M6y0vDcbJzmrt-PEIKsDzA-zG8u5XeRaHcPEm6toUyk/preset:view/plain/09799ac646aa7e5e7e50b9f74dd7a1cc-2980633002794779413.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.841923,
+            "list_id": 131924159,
+            "list_time": 1776745861000,
+            "location": "10.8419232,106.6436252",
+            "longitude": 106.64362,
+            "mileage": 10,
+            "mileage_v2": 46302,
+            "motorbikebrand": 1,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 15,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 11,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2018"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 41000000,
+            "price_string": "41.000.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2018,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/28014454",
+                "full_name": "Phạm Ân",
+                "live_ads": 32,
+                "sold_ads": 33
+            },
+            "sold_ads": 33,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Honda PCX 125 2018 Đen 46302 km",
+            "thumbnail_image": "https://cdn.chotot.com/s_tTSXYUnthFKm5KUhvGQyDdGxcF2DB5QHhF1zLPvQ4/preset:listing/plain/b9262bea8aed59fe88d2a02e17c2d81e-2980633003068501251.jpg",
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "vehicleguarantee": 2,
+            "videos": [
+                {
+                    "gif_url": "https://videodelivery.net/9fd0941037091021cfea4e5740709b61/thumbnails/thumbnail.gif?width=144&height=216&duration=3s&fps=15&fit=crop",
+                    "id": "9fd0941037091021cfea4e5740709b61",
+                    "thumbnail": "https://videodelivery.net/9fd0941037091021cfea4e5740709b61/thumbnails/thumbnail.jpg",
+                    "url": "https://videodelivery.net/9fd0941037091021cfea4e5740709b61/manifest/video.m3u8",
+                    "view_count": 30
+                }
+            ],
+            "ward": 9268,
+            "ward_name": "Phường 12",
+            "ward_name_v3": "Phường An Hội Tây",
+            "webp_image": "https://cdn.chotot.com/lK0RvOHPqzh75DGZxD2SSil1V5VhAe2S9eGVKHUm2y8/preset:listing/plain/b9262bea8aed59fe88d2a02e17c2d81e-2980633003068501251.webp"
+        },
+        {
+            "account_id": 1789222,
+            "account_name": "Lê Nhân",
+            "account_oid": "259eac1f3178326947a70711b19309e6",
+            "ad_features": [],
+            "ad_id": 174152145,
+            "ad_labels": [],
+            "area": 109,
+            "area_name": "Quận Bình Thạnh",
+            "area_v2": 13109,
+            "avatar": "https://cdn.chotot.com/uac2/1789222",
+            "average_rating": 5,
+            "average_rating_for_seller": 4.9,
+            "body": "PCX 125 2017  -  khoá smartkey \nBản đặc biệt đen nhám \nXe cực đẹp \nMáy móc nguyên zin 100%\nMáy cực êm cực mạnh \nBSTP 1 đời chủ công chứng sang tên",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "7 phút trước",
+            "fee_type": [],
+            "full_name": "Lê Nhân",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/vAMrzHZJc59QwXZOg6e5z1fgMh9i5tVDTlGloiGlu5c/preset:listing/plain/150b7e88a83b6e2dc5e5c7fbd9daa887-2970726151602626061.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/tehdrQTkpHyG1rOZha7tqIWRFZZdg2VzUWqeqAHu54I/preset:view/plain/150b7e88a83b6e2dc5e5c7fbd9daa887-2970726151602626061.jpg",
+                    "thumbnail": "https://cdn.chotot.com/vAMrzHZJc59QwXZOg6e5z1fgMh9i5tVDTlGloiGlu5c/preset:listing/plain/150b7e88a83b6e2dc5e5c7fbd9daa887-2970726151602626061.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/GtU6Tv-XSTiGpBRYWbJxNxoO7vpfVoaxggWlAAtHiJY/preset:view/plain/ef13a33c269de5ef6b377912d9ecd56f-2970726151045011371.jpg",
+                    "thumbnail": "https://cdn.chotot.com/r6HNgdipI1haVCbS0pYd-4d8Je6rUzQDHwuTP975iyU/preset:listing/plain/ef13a33c269de5ef6b377912d9ecd56f-2970726151045011371.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/11wGlScOqsPvEetBmGEXXlJrgioT5c5eHEGrRTIkvdM/preset:view/plain/6dfc1a8512afef85e2fb179000a32754-2970726151570276107.jpg",
+                    "thumbnail": "https://cdn.chotot.com/3ZldoCxrFIMEu1DGXhLsylKdyUONyDJjnuTcJ7ATqug/preset:listing/plain/6dfc1a8512afef85e2fb179000a32754-2970726151570276107.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/__MvsOLJVxLG3ErbYYV5K-gUDEq9S_9lPW2ByAG2Dgc/preset:view/plain/9c393fbefe10a465a0e29f580dd8749f-2970726151452731070.jpg",
+                    "thumbnail": "https://cdn.chotot.com/ESnyox91EFLah03CFWCwc_IS3Ejc_kxGrj26NBcNwvA/preset:listing/plain/9c393fbefe10a465a0e29f580dd8749f-2970726151452731070.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/tehdrQTkpHyG1rOZha7tqIWRFZZdg2VzUWqeqAHu54I/preset:view/plain/150b7e88a83b6e2dc5e5c7fbd9daa887-2970726151602626061.jpg",
+                "https://cdn.chotot.com/GtU6Tv-XSTiGpBRYWbJxNxoO7vpfVoaxggWlAAtHiJY/preset:view/plain/ef13a33c269de5ef6b377912d9ecd56f-2970726151045011371.jpg",
+                "https://cdn.chotot.com/11wGlScOqsPvEetBmGEXXlJrgioT5c5eHEGrRTIkvdM/preset:view/plain/6dfc1a8512afef85e2fb179000a32754-2970726151570276107.jpg",
+                "https://cdn.chotot.com/__MvsOLJVxLG3ErbYYV5K-gUDEq9S_9lPW2ByAG2Dgc/preset:view/plain/9c393fbefe10a465a0e29f580dd8749f-2970726151452731070.jpg",
+                "https://cdn.chotot.com/8uT87g4HPsj0T6ipsl2MVlADN6Cv83Zygxv-ZA4psPs/preset:view/plain/59e3dfc86a139e66e46305a89bf0856b-2970726150845125318.jpg",
+                "https://cdn.chotot.com/ItBGhofy_TDAt2D3v7YR0bBNQzsz1dgP250-4BN_qfc/preset:view/plain/e4e19f015e2fc1554fa74c12d0a3648f-2970726151007284827.jpg",
+                "https://cdn.chotot.com/J04sre4VvUaHsig-bGxU8W8d6_QSWUqjxOTV7q3cc94/preset:view/plain/76a2f86a3164f7297cbc535ffb3de9eb-2970726151136417596.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.8059,
+            "list_id": 130740586,
+            "list_time": 1776745825000,
+            "location": "10.8058993,106.7050362",
+            "longitude": 106.70504,
+            "mileage": 6,
+            "mileage_v2": 25000,
+            "motorbikebrand": 1,
+            "motorbikemodel": 15,
+            "motorbiketype": 1,
+            "number_of_images": 7,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2017"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 33800000,
+            "price_string": "33.800.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2017,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/1789222",
+                "full_name": "Lê Nhân",
+                "live_ads": 94,
+                "sold_ads": 869
+            },
+            "sold_ads": 869,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "PCX 125 2017 đen nhám, smartkey. BSTP 1 đời chủ",
+            "thumbnail_image": "https://cdn.chotot.com/vAMrzHZJc59QwXZOg6e5z1fgMh9i5tVDTlGloiGlu5c/preset:listing/plain/150b7e88a83b6e2dc5e5c7fbd9daa887-2970726151602626061.jpg",
+            "total_rating": 22,
+            "total_rating_for_seller": 20,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9287,
+            "ward_name": "Phường 24",
+            "ward_name_v3": "Phường Bình Thạnh",
+            "webp_image": "https://cdn.chotot.com/Czt3xnz6wpbul8VPbBw51mOvayLHWBQjNsoSm33gE5U/preset:listing/plain/150b7e88a83b6e2dc5e5c7fbd9daa887-2970726151602626061.webp"
+        },
+        {
+            "account_id": 13137830,
+            "account_name": "XE MÁY THỦ ĐỨC",
+            "account_oid": "6486cb394fa5ee0a8b42f5d6404d3357",
+            "ad_features": [],
+            "ad_id": 173958292,
+            "ad_labels": [],
+            "area": 119,
+            "area_name": "Thành phố Thủ Đức",
+            "area_v2": 13119,
+            "avatar": "https://cdn.chotot.com/uac2/13137830",
+            "average_rating": 4.7,
+            "average_rating_for_seller": 4.4,
+            "body": "🛵 YAMAHA FINO 2022 – XE MỘT CHỦ, GIỮ KỸ TỪ MỚI 🛵\n\n✨ Fino đời 2022, dáng cổ điển, đi phố rất hợp\n📊 Chuẩn ODO – bao đồng hồ\n\n🔧 Tình trạng xe:\n✅ Xe một chủ mua từ mới\n✅ Chân áo sơn zin – nước sơn còn đẹp\n✅ Ốc bánh trước sau chưa mở – xe zin đúng nghĩa\n✅ Máy móc vận hành ổn định, chạy êm\n\n📄 Giấy tờ – pháp lý:\n📘 BSTP\n👤 Chính chủ ký\n🧾 Bao sang tên + bấm biển số định danh mới trọn gói\n\n💰 Giá bán:\n🔥 32.500.000đ 👉 bao sang tên bấm biển định danh mới\n\n✳️ Cam kết cửa hàng:\n✔️ Xe đúng mô tả – chuẩn odo\n✔️ Test xe thoải mái trước khi mua\n🔄 Bao quay đầu 10–30% tùy giá trị xe và thời điểm\n\n📍 Địa chỉ cửa hàng:\n🏠 413 Kha Vạn Cân, P. Linh Đông, TP Thủ Đức – TP.HCM",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "7 phút trước",
+            "fee_type": [],
+            "full_name": "XE MÁY THỦ ĐỨC",
+            "image": "https://cdn.chotot.com/5OxhqGWhquEswNrxCFrJpfegxHKYCULZckrldGB2lVE/preset:listing/plain/10b143a1da91ef069afaf002334350b4-2969156786809935504.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/cgjKCzNRgwiXNxYM1VsdVQIwlzajP3kIzW9iLqKEizw/preset:view/plain/10b143a1da91ef069afaf002334350b4-2969156786809935504.jpg",
+                    "thumbnail": "https://cdn.chotot.com/5OxhqGWhquEswNrxCFrJpfegxHKYCULZckrldGB2lVE/preset:listing/plain/10b143a1da91ef069afaf002334350b4-2969156786809935504.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/Xr_xgoACivBSOzvUj46_yMaQCZMZJNtb289mFw-QKZ8/preset:view/plain/e0ca105aecc08848682f61bc5e5272f1-2969156786853511203.jpg",
+                    "thumbnail": "https://cdn.chotot.com/HX7-4yL6sXCpSmysIEV7JGoopgddYRSJUehZ14Itzyk/preset:listing/plain/e0ca105aecc08848682f61bc5e5272f1-2969156786853511203.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/RtGhrVC5On9CIRfFjzXqy4tusThRuXAu-NE8lf9R4dE/preset:view/plain/606877c36f7c75923f4498670c061a8d-2969156786842401313.jpg",
+                    "thumbnail": "https://cdn.chotot.com/1iV4YRBN8r_HdFNiQJRsQBE3ahIOHgKwFdk861Dk5PU/preset:listing/plain/606877c36f7c75923f4498670c061a8d-2969156786842401313.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/3YCtgvjZfwJ9kwNmaGVNAYAryR9r-i26A91YQopx5zI/preset:view/plain/e5fe40d484858a0273b0fca45290a931-2969156786912549314.jpg",
+                    "thumbnail": "https://cdn.chotot.com/igzJ90D9HIDEnKay_GR56upFjwTSjcUqAYWCRSSJ2Ww/preset:listing/plain/e5fe40d484858a0273b0fca45290a931-2969156786912549314.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/cgjKCzNRgwiXNxYM1VsdVQIwlzajP3kIzW9iLqKEizw/preset:view/plain/10b143a1da91ef069afaf002334350b4-2969156786809935504.jpg",
+                "https://cdn.chotot.com/Xr_xgoACivBSOzvUj46_yMaQCZMZJNtb289mFw-QKZ8/preset:view/plain/e0ca105aecc08848682f61bc5e5272f1-2969156786853511203.jpg",
+                "https://cdn.chotot.com/RtGhrVC5On9CIRfFjzXqy4tusThRuXAu-NE8lf9R4dE/preset:view/plain/606877c36f7c75923f4498670c061a8d-2969156786842401313.jpg",
+                "https://cdn.chotot.com/3YCtgvjZfwJ9kwNmaGVNAYAryR9r-i26A91YQopx5zI/preset:view/plain/e5fe40d484858a0273b0fca45290a931-2969156786912549314.jpg",
+                "https://cdn.chotot.com/cRqDC9iTca89dqcN6XEWisNG_muUbYFuMg29NekABXE/preset:view/plain/94c1669e3157fa2dab7410ac48f581cf-2969156787080724680.jpg",
+                "https://cdn.chotot.com/uT6CIehlMEmh4M8InwBT0W3NwHib3SNYGba4wpnvO8w/preset:view/plain/e073c13c26b539d5382d61255cd5fab6-2969156787098555703.jpg",
+                "https://cdn.chotot.com/T4GQcdPsY6NGx5sfJKlQ0r8zBvnrqGqwp9Qf5oSkK-k/preset:view/plain/3f667ff5832b2e02aee4de404332b71b-2969156787068887296.jpg",
+                "https://cdn.chotot.com/jWLS8y9BHJLbGDauk7-wZhTFyOu-2wPIY4jus89IFZk/preset:view/plain/2d3800a8a4d0a221b3dc69e34553ef4a-2969156787237218158.jpg",
+                "https://cdn.chotot.com/8JRTNYfjgxoHvQaA5CIT_eDZ4JOVzYnFEjU2bX97CUU/preset:view/plain/c49e0396bd56e82a2ddb4478ded855f7-2969156787151190505.jpg",
+                "https://cdn.chotot.com/XCENe37cfBdCMnHBGcfhvACOXz8MYKIxinneeXVwghI/preset:view/plain/749c8fe6d1cafd44b7addb5d8549db97-2969156787296030476.jpg",
+                "https://cdn.chotot.com/_LLi9zQvzlNrceOGD5DnMptcRoKHDE3wR7NB-67Wsn4/preset:view/plain/8f8ffbf98e1cd2bad74913122df4f1e8-2969156787273757567.jpg",
+                "https://cdn.chotot.com/CDE2jiLHzOLu7GVzTJMi-A6zZajh-AG-pI5ZnaIa93I/preset:view/plain/e901c4f47d821895a6a93aecd37a3837-2969156788315856328.jpg",
+                "https://cdn.chotot.com/UW4rEx7QIB9TqvOz1yu8VgXy5ahTrU-D9B4osz3j5bI/preset:view/plain/3186bd76ca57d7184889b723ebf7f70a-2969156787443557693.jpg",
+                "https://cdn.chotot.com/DcgyyJrJOjAWeqzbJgG3f44_Rjk9ILmSLcMVxtqj7S4/preset:view/plain/3724db13dcff7fc92dd620d1d0c3a891-2969156787499262044.jpg",
+                "https://cdn.chotot.com/8Sqj3olsHyeJojYxHEm1lZvDXPDIeK-28OMiL4tX8go/preset:view/plain/9905bb1edb361441c28280be1ac88553-2969156787577643336.jpg",
+                "https://cdn.chotot.com/ozQ1h7lUOj_TKLdJdpZo6UYiy7SSzAsybZPerVxOLuw/preset:view/plain/2150479e211f324cffdf79838ac40135-2969156787425981587.jpg",
+                "https://cdn.chotot.com/4l3AE6CRP0p5rs0W-RBHPeNSlNZ3UgD5_59KjdVtHYY/preset:view/plain/fa9b1a09b45292aadc0b75e1b1524d5c-2969156787577653918.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": true,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.851773,
+            "list_id": 130570346,
+            "list_time": 1776745800000,
+            "location": "10.851773,106.7467717",
+            "longitude": 106.74677,
+            "mileage": 3,
+            "mileage_v2": 12000,
+            "motorbikebrand": 2,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 610,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 17,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2022"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 32500000,
+            "price_string": "32.500.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2022,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/13137830",
+                "full_name": "XE MÁY THỦ ĐỨC",
+                "live_ads": 53,
+                "sold_ads": 760
+            },
+            "shop": {
+                "address": "Đường Kha Vạn Cân, Phường Linh Đông, Thành phố Thủ Đức, Thành phố Hồ Chí Minh, 71221, Việt Nam",
+                "alias": "9TufnY7Sfrg8bWi",
+                "createdDate": "1664175355",
+                "isVerified": true,
+                "modifiedDate": 1775474157,
+                "name": "CỬA HÀNG XE MÁY THỦ ĐỨC",
+                "profileImageUrl": "https://cdn.chotot.com/8dq_1W1zyixh6GKS1frbPUPDaCv50_cxneGGYAqojwo/preset:shopava/plain/eead1f60b6db0a9699b47537ec344cbe-2870285293636749456.jpg",
+                "service_type": "membership",
+                "shopsCategoriesRelationships": [
+                    {
+                        "categoryId": 2000
+                    }
+                ],
+                "status": "accepted",
+                "urls": [
+                    {
+                        "url": "xemaythuduc"
+                    }
+                ]
+            },
+            "shop_alias": "9TufnY7Sfrg8bWi",
+            "sold_ads": 760,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "💥Yamaha Fino 2022 Hàng hiếm-Bao sang tên✌️",
+            "thumbnail_image": "https://cdn.chotot.com/5OxhqGWhquEswNrxCFrJpfegxHKYCULZckrldGB2lVE/preset:listing/plain/10b143a1da91ef069afaf002334350b4-2969156786809935504.jpg",
+            "total_rating": 33,
+            "total_rating_for_seller": 31,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9247,
+            "ward_name": "Phường Linh Đông (Quận Thủ Đức cũ)",
+            "ward_name_v3": "Phường Hiệp Bình",
+            "webp_image": "https://cdn.chotot.com/ahbZXfg3Xnfvtb-1NDUdLdqf0br2BmdUh67aGiAhLO4/preset:listing/plain/10b143a1da91ef069afaf002334350b4-2969156786809935504.webp"
+        },
+        {
+            "account_id": 30822288,
+            "account_name": "Anh Imotorbike ",
+            "account_oid": "6c0fc3925f3b596ebd077dc59d69e68b",
+            "ad_features": [],
+            "ad_id": 175518632,
+            "ad_labels": [],
+            "area": 110,
+            "area_name": "Quận Gò Vấp",
+            "area_v2": 13110,
+            "avatar": "https://cdn.chotot.com/uac2/30822288",
+            "body": "🔥 YAMAHA NVX 2017 – GIÁ TỐT CHO ANH EM ĐI LÀM 🔥\n\n💰 Giá: 27.000.000đ (có thương lượng nhẹ)\n\n🏍️ Yamaha NVX 2017\n\nMàu: Đen vàng thể thao\nOdo: 28.092 km\nMáy êm, chạy bốc, cực kỳ tiết kiệm xăng\n✅ CAM KẾT CHẤT LƯỢNG\n\n✔️ Máy zin \n✔️ Ngoại hình ổn, đẹp\n✔️ Không tai nạn \n\n🛠️ CHÍNH SÁCH HỖ TRỢ\n\n🔁 6 ngày đổi trả \n🛡️ 6 tháng bảo hành động cơ\n📄 Hỗ trợ giấy tờ – sang tên nhanh gọn\n\n📍 XEM XE TRỰC TIẾP\n\n👉 Showroom: 33–35 Phạm Văn Ngôn, Thủ Đức\n\n📞 Liên hệ ngay để giữ xe – giá còn thương lượng cho anh em thiện chí!",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "7 phút trước",
+            "fee_type": [],
+            "full_name": "Anh Imotorbike ",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/L-_m0ujrDCqBTFX7CymEBlwHgGxcBObsxSsam03asNQ/preset:listing/plain/a8c4b769437ec962b101bc2c09667832-2980480872519386788.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/o4NOwAQ64LHFA8LAFZRnXUw6a_khNZf1d7RGvHr_Csw/preset:view/plain/a8c4b769437ec962b101bc2c09667832-2980480872519386788.jpg",
+                    "thumbnail": "https://cdn.chotot.com/L-_m0ujrDCqBTFX7CymEBlwHgGxcBObsxSsam03asNQ/preset:listing/plain/a8c4b769437ec962b101bc2c09667832-2980480872519386788.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/WxnN4uxLnkkvFfoNqdSrYnlWPGqeVVzVjsbWfDFUI8A/preset:view/plain/9d60ae28e93455b314c58dbb4bccb8f7-2980480871630406421.jpg",
+                    "thumbnail": "https://cdn.chotot.com/l-HRxjmg0URIsckeDVOEqwpRUQrzOY2puM9KSfREbXY/preset:listing/plain/9d60ae28e93455b314c58dbb4bccb8f7-2980480871630406421.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/U1M5SLOQZMW9wBURCrR1Pkd8ZVp7B9WseluIKY7Omio/preset:view/plain/d8bd4ae8c26cc2349aa10452a16adc7d-2980480871808826410.jpg",
+                    "thumbnail": "https://cdn.chotot.com/eaI_Sr_qNMwLj8Ke3rB5TpHXuuZHa6xkMq4HZNNW8_c/preset:listing/plain/d8bd4ae8c26cc2349aa10452a16adc7d-2980480871808826410.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/IX3CSxopbyaJyq46HjRtrxfM-3PeJGZnr6821E60uv0/preset:view/plain/d818a76d229bed98a573bdf7257bf65a-2980480871972696179.jpg",
+                    "thumbnail": "https://cdn.chotot.com/2U-c73Bl8GsxiM8SoaQzQryyT6impr__e2P-4USLV9s/preset:listing/plain/d818a76d229bed98a573bdf7257bf65a-2980480871972696179.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/o4NOwAQ64LHFA8LAFZRnXUw6a_khNZf1d7RGvHr_Csw/preset:view/plain/a8c4b769437ec962b101bc2c09667832-2980480872519386788.jpg",
+                "https://cdn.chotot.com/WxnN4uxLnkkvFfoNqdSrYnlWPGqeVVzVjsbWfDFUI8A/preset:view/plain/9d60ae28e93455b314c58dbb4bccb8f7-2980480871630406421.jpg",
+                "https://cdn.chotot.com/U1M5SLOQZMW9wBURCrR1Pkd8ZVp7B9WseluIKY7Omio/preset:view/plain/d8bd4ae8c26cc2349aa10452a16adc7d-2980480871808826410.jpg",
+                "https://cdn.chotot.com/IX3CSxopbyaJyq46HjRtrxfM-3PeJGZnr6821E60uv0/preset:view/plain/d818a76d229bed98a573bdf7257bf65a-2980480871972696179.jpg",
+                "https://cdn.chotot.com/8Gr7fzMDFYZOBPiCtKvCq42RJ8i-m3b_HAC_FuoKxFY/preset:view/plain/714aa38d8a2653c97bfa97f8f758dc63-2980480872339151896.jpg",
+                "https://cdn.chotot.com/BZYbPuEd9HEqmEE3P2DyYAqO1iVKVyj-odp8G3mwkGQ/preset:view/plain/228e9f99a4901fd2a97c001b4b8c570e-2980480872523068851.jpg",
+                "https://cdn.chotot.com/Q4L6VDnyK6KH3gjh9YfStN2u7Ip_R6LBjgDCWiP0e4k/preset:view/plain/6bc6437bac53878f17abdad767c30dfd-2980480872472108924.jpg",
+                "https://cdn.chotot.com/g_oxTh52NGsf9B8-qOEtA-Y41xyIoGq02Em2FC-DQMU/preset:view/plain/0e09a6d0edea86716e5be1646f33983c-2980480872761863427.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.834721,
+            "list_id": 131905042,
+            "list_time": 1776745800000,
+            "location": "10.8347203,106.6394461",
+            "longitude": 106.63944,
+            "mileage": 6,
+            "mileage_v2": 28092,
+            "motorbikebrand": 2,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 370,
+            "motorbikeorigin": 7,
+            "motorbiketype": 1,
+            "number_of_images": 8,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2017"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 27000000,
+            "price_string": "27.000.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2017,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/30822288",
+                "full_name": "Anh Imotorbike ",
+                "live_ads": 8,
+                "sold_ads": 5
+            },
+            "sold_ads": 5,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Yamaha NVX 2017 Đen vàng 28.092 km",
+            "thumbnail_image": "https://cdn.chotot.com/L-_m0ujrDCqBTFX7CymEBlwHgGxcBObsxSsam03asNQ/preset:listing/plain/a8c4b769437ec962b101bc2c09667832-2980480872519386788.jpg",
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "vehicleguarantee": 2,
+            "videos": [],
+            "ward": 9268,
+            "ward_name": "Phường 12",
+            "ward_name_v3": "Phường An Hội Tây",
+            "webp_image": "https://cdn.chotot.com/iL7AFsQmh0H8dmmKZU2pUlhAYH7GoWphx9ghR8jmP0g/preset:listing/plain/a8c4b769437ec962b101bc2c09667832-2980480872519386788.webp"
+        },
+        {
+            "account_id": 29275016,
+            "account_name": "nnh",
+            "account_oid": "96ef956c834d24e9ad943abfc73c5079",
+            "ad_features": [],
+            "ad_id": 175529431,
+            "ad_labels": [],
+            "area": 112,
+            "area_name": "Quận Tân Bình",
+            "area_v2": 13112,
+            "avatar": "https://cdn.chotot.com/uac2/29275016",
+            "body": "Ab bstp ko chính chủ  giấy tờ đầy đủ viết giấy bao tranh chấp,máy êm,full chức năng,ngoại hình liền lạc,mua bán trực tiếp bớt cho ai nhanh gọn ",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "8 phút trước",
+            "fee_type": [],
+            "full_name": "nnh",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/I_ewuL5st7NtS-EwGSXCqGKR488iq94nxB1ffxbEzrg/preset:listing/plain/782c30fcf295d88741d3353feebf33b1-2980584295325532949.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/1YWtuq_y7yyxBhgzDTCeWWmZ70EKe23wzeFXECRFUGQ/preset:view/plain/782c30fcf295d88741d3353feebf33b1-2980584295325532949.jpg",
+                    "thumbnail": "https://cdn.chotot.com/I_ewuL5st7NtS-EwGSXCqGKR488iq94nxB1ffxbEzrg/preset:listing/plain/782c30fcf295d88741d3353feebf33b1-2980584295325532949.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/uxVfwWMcb-NfdKULGNs0Hbrv9gWxk0XG9UN4FeWDxJE/preset:view/plain/895b11827c0317bcff5a785756a5a7b6-2980584297456304917.jpg",
+                    "thumbnail": "https://cdn.chotot.com/eNnYuoFRszeet2G6nowGdm9dInMCdKxEpDJkORr7eys/preset:listing/plain/895b11827c0317bcff5a785756a5a7b6-2980584297456304917.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/VGorF1kz7jGlH0EJkSpqp2A4rWZXHMy6VXQ0vccljmA/preset:view/plain/8659ef5f3d1eae0bfba9ed338714f597-2980584297498520090.jpg",
+                    "thumbnail": "https://cdn.chotot.com/8nUkEmiTfEH_U8HyXPLfaUwM6eo-FID0wYU2pYgXmuk/preset:listing/plain/8659ef5f3d1eae0bfba9ed338714f597-2980584297498520090.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/1YWtuq_y7yyxBhgzDTCeWWmZ70EKe23wzeFXECRFUGQ/preset:view/plain/782c30fcf295d88741d3353feebf33b1-2980584295325532949.jpg",
+                "https://cdn.chotot.com/uxVfwWMcb-NfdKULGNs0Hbrv9gWxk0XG9UN4FeWDxJE/preset:view/plain/895b11827c0317bcff5a785756a5a7b6-2980584297456304917.jpg",
+                "https://cdn.chotot.com/VGorF1kz7jGlH0EJkSpqp2A4rWZXHMy6VXQ0vccljmA/preset:view/plain/8659ef5f3d1eae0bfba9ed338714f597-2980584297498520090.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.794441,
+            "list_id": 131914283,
+            "list_time": 1776745785000,
+            "location": "10.7944409,106.6545561",
+            "longitude": 106.65456,
+            "mileage": 37,
+            "mileage_v2": 999999,
+            "motorbikebrand": 1,
+            "motorbikemodel": 3,
+            "motorbiketype": 1,
+            "number_of_images": 3,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2012"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 8550000,
+            "price_string": "8.550.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2012,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/29275016",
+                "full_name": "nnh",
+                "live_ads": 2
+            },
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "Honda Air Blade Trắng",
+            "thumbnail_image": "https://cdn.chotot.com/I_ewuL5st7NtS-EwGSXCqGKR488iq94nxB1ffxbEzrg/preset:listing/plain/782c30fcf295d88741d3353feebf33b1-2980584295325532949.jpg",
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9300,
+            "ward_name": "Phường 4",
+            "ward_name_v3": "Phường Tân Sơn Nhất",
+            "webp_image": "https://cdn.chotot.com/osFeF9Y9DEP86Aw_khPji1VhTfXkBeYxNDpj5zKJp4g/preset:listing/plain/782c30fcf295d88741d3353feebf33b1-2980584295325532949.webp"
+        },
+        {
+            "account_id": 9067798,
+            "account_name": "Hiếu ",
+            "account_oid": "b277e28a7a6d59c3efc51975b313858f",
+            "ad_features": [],
+            "ad_id": 175549094,
+            "ad_labels": [],
+            "area": 119,
+            "area_name": "Thành phố Thủ Đức",
+            "area_v2": 13119,
+            "avatar": "https://cdn.chotot.com/uac2/9067798",
+            "average_rating": 4.5,
+            "average_rating_for_seller": 4.5,
+            "body": "__ HỖ TRỢ GÓP KHÔNG CẦN TRẢ TRƯỚC \n\n__ NỢ XẤU TRẢ TRƯỚC 50% , BAO ĐẬU GÓP NỢ XẤU \n\n_ CÓ QUẸT THẺ TÍN DỤNG LÃI 0%\n\n__ HONDA AB 125 2018 Có Bộ Chống Trộm\n_ BS_07750 BS 9 nút chính chủ \n_ Máy móc  zin Êm  cực kì ngon máy êm \n_ Dàn ngoài con rất đẹp liền lạc ok\n_ dàn chân cứng cáp sạch sẽ mới keng\n_ Xe đi giữ kĩ , thay nhớt bảo dưỡng thường xuyên ae về chi việc đổ xăng là vi vu\n\n__ GIÁ : 26tr5\n\nXem xe 588 Tô Ngọc Vân P.Tam Bình Thủ Đức",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 1,
+            "date": "8 phút trước",
+            "fee_type": [],
+            "full_name": "Hiếu ",
+            "giveaway": false,
+            "has_video": true,
+            "image": "https://cdn.chotot.com/5yH4f8kbPnno50MmRoubRJjh3rkKCnOM_yc9WyzaQYA/preset:listing/plain/77cfb6d433515a8d7ec4d51f367d9d6a-2980726275634327169.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/LjqdLqGpGBuHkKibKggPYSTG5LgZeifu9KFoWrkVURo/preset:view/plain/77cfb6d433515a8d7ec4d51f367d9d6a-2980726275634327169.jpg",
+                    "thumbnail": "https://cdn.chotot.com/5yH4f8kbPnno50MmRoubRJjh3rkKCnOM_yc9WyzaQYA/preset:listing/plain/77cfb6d433515a8d7ec4d51f367d9d6a-2980726275634327169.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/kMWPMBDNZEKGkeQfp495_2MG5hUI6ATaAFBz_X--Mzk/preset:view/plain/a43af68280afebcb6669e14f8abed570-2980726275959854594.jpg",
+                    "thumbnail": "https://cdn.chotot.com/jgdfCLehN8On_62-89mDvbjxE8aEEWHF-hVoVfMCYIU/preset:listing/plain/a43af68280afebcb6669e14f8abed570-2980726275959854594.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/2LnD7RGBkP3lWtx8TxJBGV8lHPloCpb56FsarZYOmWU/preset:view/plain/98c5e4c0162609b1a84497aeecefa6ac-2980726275806608327.jpg",
+                    "thumbnail": "https://cdn.chotot.com/LlD9I5DFtBPJo_s5wfMnTUEiOIG6WA9pI8Ta9w7yYoc/preset:listing/plain/98c5e4c0162609b1a84497aeecefa6ac-2980726275806608327.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/vAPq2uiWScDoYb0G1iTbeUOgENI0HLPElHcI0BQLc9c/preset:view/plain/e01534441fa0add6a61459e67e3f5f35-2980726275988288947.jpg",
+                    "thumbnail": "https://cdn.chotot.com/QNk1Ukc3r_WQdfskmONdVNgzkzIko5tqGYJ1I-aF9Xg/preset:listing/plain/e01534441fa0add6a61459e67e3f5f35-2980726275988288947.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/LjqdLqGpGBuHkKibKggPYSTG5LgZeifu9KFoWrkVURo/preset:view/plain/77cfb6d433515a8d7ec4d51f367d9d6a-2980726275634327169.jpg",
+                "https://cdn.chotot.com/kMWPMBDNZEKGkeQfp495_2MG5hUI6ATaAFBz_X--Mzk/preset:view/plain/a43af68280afebcb6669e14f8abed570-2980726275959854594.jpg",
+                "https://cdn.chotot.com/2LnD7RGBkP3lWtx8TxJBGV8lHPloCpb56FsarZYOmWU/preset:view/plain/98c5e4c0162609b1a84497aeecefa6ac-2980726275806608327.jpg",
+                "https://cdn.chotot.com/vAPq2uiWScDoYb0G1iTbeUOgENI0HLPElHcI0BQLc9c/preset:view/plain/e01534441fa0add6a61459e67e3f5f35-2980726275988288947.jpg",
+                "https://cdn.chotot.com/_Gwl6Yfm_tDjPKR1BV8u2BhTFytFrMTm4hG1gNxnCfE/preset:view/plain/00f1adfcca2cf019be1fe7697243e3bb-2980726276188036076.jpg",
+                "https://cdn.chotot.com/VboBP5I7G8-Uz2OgyyiitqTk2EnsvqC9VeWZsS3Sqi0/preset:view/plain/19d4a895e3369b1d6d78a412f386f41e-2980726276181470467.jpg",
+                "https://cdn.chotot.com/ua8u2-qEJMJ0YvxN-cQikbBMmgvDIw3nseSkL2V_I88/preset:view/plain/07e636098e52da54127ca94333dc7a4b-2980726276327482607.jpg",
+                "https://cdn.chotot.com/nmflajP5Fu1o86DJGNj1qJpY432OGBOFPTwAXfZcvkM/preset:view/plain/5f05786aeddc1743180f2236e76b1042-2980726276463872357.jpg",
+                "https://cdn.chotot.com/vHJfLFz5ATs1FhseIfJit0S0wlt0f2rjFgu9d7v1Vbo/preset:view/plain/8ea690ac59d3c51064e856fab8b0052f-2980726276542894989.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": true,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.867641,
+            "list_id": 131931251,
+            "list_time": 1776745765000,
+            "location": "10.8676413,106.7337841",
+            "longitude": 106.73379,
+            "mileage": 1,
+            "mileage_v2": 0,
+            "motorbikebrand": 1,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 3,
+            "motorbikeorigin": 1,
+            "motorbiketype": 1,
+            "number_of_images": 9,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2018"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "plate": "x",
+            "plate_filter": "x",
+            "price": 26500000,
+            "price_string": "26.500.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2018,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/9067798",
+                "full_name": "Hiếu ",
+                "live_ads": 91,
+                "sold_ads": 239
+            },
+            "shop": {
+                "address": "Tô Ngọc Vân, Phường Tam Bình, Thành phố Thủ Đức, Thành phố Hồ Chí Minh, 75207, Việt Nam",
+                "alias": "IcaRhQNCZKCV1oH",
+                "createdDate": "1536726530",
+                "isVerified": true,
+                "modifiedDate": 1776037266,
+                "name": "Cửa hàng Trung Hiếu",
+                "profileImageUrl": "https://cdn.chotot.com/d2fjzSx12XmV71NR_XnUuZlaWzLLC6uuvNuukO40u8Y/preset:shopava/plain/504d917cd7c54a8378225cd96d4ba0d8-2848275438204737765.jpg",
+                "service_type": "membership",
+                "shopsCategoriesRelationships": [
+                    {
+                        "categoryId": 2000
+                    }
+                ],
+                "status": "accepted",
+                "urls": [
+                    {
+                        "url": "cuahangtrunghieu"
+                    }
+                ]
+            },
+            "shop_alias": "IcaRhQNCZKCV1oH",
+            "sold_ads": 239,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "AB 125 2018 BSTP CHÍNH CHỦ CÓ BÁN GÓP",
+            "thumbnail_image": "https://cdn.chotot.com/5yH4f8kbPnno50MmRoubRJjh3rkKCnOM_yc9WyzaQYA/preset:listing/plain/77cfb6d433515a8d7ec4d51f367d9d6a-2980726275634327169.jpg",
+            "total_rating": 22,
+            "total_rating_for_seller": 22,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "vehicleguarantee": 2,
+            "videos": [
+                {
+                    "gif_url": "https://videodelivery.net/14ec2ced465c70cd1579d4d08c2fdd12/thumbnails/thumbnail.gif?width=144&height=216&duration=3s&fps=15&fit=crop",
+                    "id": "14ec2ced465c70cd1579d4d08c2fdd12",
+                    "thumbnail": "https://videodelivery.net/14ec2ced465c70cd1579d4d08c2fdd12/thumbnails/thumbnail.jpg",
+                    "url": "https://videodelivery.net/14ec2ced465c70cd1579d4d08c2fdd12/manifest/video.m3u8",
+                    "view_count": 9
+                }
+            ],
+            "ward": 9241,
+            "ward_name": "Phường Tam Bình (Quận Thủ Đức cũ)",
+            "ward_name_v3": "Phường Tam Bình",
+            "webp_image": "https://cdn.chotot.com/YpF1nWxfkIoQNF-BU_58_B9iOjDQQxpJcZ6mt8Vtuug/preset:listing/plain/77cfb6d433515a8d7ec4d51f367d9d6a-2980726275634327169.webp"
+        },
+        {
+            "account_id": 1581250,
+            "account_name": "Phạm Đức",
+            "account_oid": "c60712d9351a2c2f01a7f1739e5742d9",
+            "ad_features": [],
+            "ad_id": 174773173,
+            "ad_labels": [],
+            "area": 103,
+            "area_name": "Quận 8",
+            "area_v2": 13103,
+            "avatar": "https://cdn.chotot.com/uac2/1581250",
+            "average_rating": 4.6,
+            "average_rating_for_seller": 4.3,
+            "body": "⭕️ ( Nậu xớ chỉ cần 50 bao đậu ) ⭕️\n👉 Sh 150 - 2020\n👉 Máy Móc cực êm- chạy nhẹ tưng\n👉 Dàn ngoài như ảnh ... keng xà beng\n👉 Giấy Tờ chính chủ - sang tên vô tư\n🛑: Giá : 78.800\n- xem xe 460 Phạm thế hiển Q8\nLh : ***",
+            "business_days": [],
+            "category": 2020,
+            "category_name": "Xe máy",
+            "company_ad": true,
+            "condition_ad": 1,
+            "condition_ad_name": "Đã sử dụng",
+            "contain_videos": 2,
+            "date": "8 phút trước",
+            "fee_type": [],
+            "full_name": "Phạm Đức",
+            "giveaway": false,
+            "image": "https://cdn.chotot.com/4rRk28mvkd-Iw2hLCNeJ8lPfdQJKj510XB9TMHj7wok/preset:listing/plain/84624fce4ddf03a1607d400f1dd77c11-2975965392721753297.jpg",
+            "image_thumbnails": [
+                {
+                    "image": "https://cdn.chotot.com/80ikxZUuk00uTWexhu-nMXk0TkKPulf0cn3jrvsICD8/preset:view/plain/84624fce4ddf03a1607d400f1dd77c11-2975965392721753297.jpg",
+                    "thumbnail": "https://cdn.chotot.com/4rRk28mvkd-Iw2hLCNeJ8lPfdQJKj510XB9TMHj7wok/preset:listing/plain/84624fce4ddf03a1607d400f1dd77c11-2975965392721753297.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/ALqlm73QmwfhzljdfGu4yANf6smv7xBg4ZmbZirfZpU/preset:view/plain/8eec2bfea0a7ecb897903a8e418bc016-2975965391427507909.jpg",
+                    "thumbnail": "https://cdn.chotot.com/DnFhriYm6vsSknS07fkEWem4dq3BC9naiWElM5DBBqI/preset:listing/plain/8eec2bfea0a7ecb897903a8e418bc016-2975965391427507909.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/LALj4bjkKtNC12xCD0phICbXAaVRWWzGOofITPILtVk/preset:view/plain/587fea6c61c3121c77c19fc0a4fbb0e2-2975965392046894040.jpg",
+                    "thumbnail": "https://cdn.chotot.com/d1kFDAHcn4jX5mf41i3WWIUN0GRp9-IYvjUKL0f4IuQ/preset:listing/plain/587fea6c61c3121c77c19fc0a4fbb0e2-2975965392046894040.jpg"
+                },
+                {
+                    "image": "https://cdn.chotot.com/fpYauTAVm9v9xrLs_81QHZ72_TqEbVSk5kw2qPkUaew/preset:view/plain/49ed61d3eefb848eb8581e4eb1f51117-2975965392284601180.jpg",
+                    "thumbnail": "https://cdn.chotot.com/SalXx4ns94ifjkwDM_n5d1pTzE0Pm4ifyhy1B646ZiM/preset:listing/plain/49ed61d3eefb848eb8581e4eb1f51117-2975965392284601180.jpg"
+                }
+            ],
+            "images": [
+                "https://cdn.chotot.com/80ikxZUuk00uTWexhu-nMXk0TkKPulf0cn3jrvsICD8/preset:view/plain/84624fce4ddf03a1607d400f1dd77c11-2975965392721753297.jpg",
+                "https://cdn.chotot.com/ALqlm73QmwfhzljdfGu4yANf6smv7xBg4ZmbZirfZpU/preset:view/plain/8eec2bfea0a7ecb897903a8e418bc016-2975965391427507909.jpg",
+                "https://cdn.chotot.com/LALj4bjkKtNC12xCD0phICbXAaVRWWzGOofITPILtVk/preset:view/plain/587fea6c61c3121c77c19fc0a4fbb0e2-2975965392046894040.jpg",
+                "https://cdn.chotot.com/fpYauTAVm9v9xrLs_81QHZ72_TqEbVSk5kw2qPkUaew/preset:view/plain/49ed61d3eefb848eb8581e4eb1f51117-2975965392284601180.jpg",
+                "https://cdn.chotot.com/V-98R9Nv_Du3pRhoWQqmuIWikZmR-hpCK3_UCbe-2d0/preset:view/plain/e2efc80882a9ebab0b72f5c83ab53bb5-2975965393342153863.jpg",
+                "https://cdn.chotot.com/IXcV2cwil_uTTcTHa5BLeEIx4pSZLRUctiSgnCCoMg4/preset:view/plain/3fefe3485efa4f8da28cd279eefe4391-2975965392535043259.jpg",
+                "https://cdn.chotot.com/UExi9UREBmSpX54Dgx9sMcBAiuduZIak2YLLnnVTQUY/preset:view/plain/b9c9539c32ba646dd599f187dc1fe5bd-2975965392956502127.jpg",
+                "https://cdn.chotot.com/8RZ_k7G2fTwbL2XM0NTbJCgDMQ6u1kGX6Xand7YsNt0/preset:view/plain/bd922146beae024a799c851a4b5e53eb-2975965392602948008.jpg",
+                "https://cdn.chotot.com/LQka_Cr2-y4ibb0c6DNrCXrjXXWyK2neJo3GqMjLmfw/preset:view/plain/88332d62d02bcf4ecc241121ffc5b93b-2975965393315682895.jpg",
+                "https://cdn.chotot.com/OM5wWHHjurPdfBVjf7VnPggm6cdXbVNGYMyrQ0UShF0/preset:view/plain/0ebb3dd815c4545a0ce2910fd3e5dc69-2975965393692497605.jpg",
+                "https://cdn.chotot.com/jIyhbwAxSeSqxSUc8m-cr0hYlBVKF-kjydlym6OQg3k/preset:view/plain/5b1be1031b60577f1cc9e9ef5cb7a6b4-2975965393298588797.jpg"
+            ],
+            "inspection_images": [],
+            "is_sticky": false,
+            "is_zalo_show": false,
+            "job_tier": 0,
+            "label_campaigns": [],
+            "latitude": 10.74274,
+            "list_id": 131271862,
+            "list_time": 1776745760000,
+            "location": "10.7427393,106.677766",
+            "longitude": 106.677765,
+            "mileage": 3,
+            "mileage_v2": 12345,
+            "motorbikebrand": 1,
+            "motorbikecapacity": 3,
+            "motorbikemodel": 19,
+            "motorbiketype": 1,
+            "number_of_images": 11,
+            "orig_list_time": 1773813720000,
+            "params": [
+                {
+                    "id": "regdate",
+                    "label": "Năm sản xuất",
+                    "value": "2020"
+                },
+                {
+                    "id": "motorbiketype",
+                    "label": "Loại xe",
+                    "value": "Tay ga"
+                },
+                {
+                    "id": "condition_ad",
+                    "label": "Tình trạng",
+                    "value": "Đã sử dụng"
+                }
+            ],
+            "price": 78800000,
+            "price_string": "78.800.000 đ",
+            "protection_entitlement": false,
+            "pty_characteristics": [],
+            "regdate": 2020,
+            "region": 13,
+            "region_name": "Tp Hồ Chí Minh",
+            "region_name_v3": "TP Hồ Chí Minh",
+            "region_v2": 13000,
+            "seller_info": {
+                "avatar": "https://cdn.chotot.com/uac2/1581250",
+                "full_name": "Phạm Đức",
+                "live_ads": 44,
+                "sold_ads": 120
+            },
+            "sold_ads": 120,
+            "special_display_images": [],
+            "specific_service_offered": [],
+            "state": "accepted",
+            "status": "active",
+            "subject": "SH 150 2020 Đỏ ( nậu xớ chỉ cần 50 củ )",
+            "thumbnail_image": "https://cdn.chotot.com/4rRk28mvkd-Iw2hLCNeJ8lPfdQJKj510XB9TMHj7wok/preset:listing/plain/84624fce4ddf03a1607d400f1dd77c11-2975965392721753297.jpg",
+            "total_rating": 9,
+            "total_rating_for_seller": 4,
+            "type": "s",
+            "veh_ecom_can_buy_now": false,
+            "veh_ecom_product_id": "",
+            "veh_ecom_shop_id": "",
+            "veh_inspected": 2,
+            "videos": [],
+            "ward": 9447,
+            "ward_name": "Phường 4",
+            "ward_name_v3": "Phường Chánh Hưng",
+            "webp_image": "https://cdn.chotot.com/V3erf28Legm8Hx-RJmlIuXPLdyJupNeW0fKJLloWgvI/preset:listing/plain/84624fce4ddf03a1607d400f1dd77c11-2975965392721753297.webp"
+        }
+    ],
+    "total": 10000
+}
